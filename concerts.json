@@ -1497,5 +1497,43 @@
     "directEventLink": false,
     "linkCheckedOn": null,
     "eventVerified": false
+  },
+  {
+    "id": "concert-c086219aa59be119",
+    "title": "Pszichedélia és punk a svájci Alpokból: jövő áprilisban Fomies-koncert a Dürer Kertben",
+    "kind": "koncert",
+    "where": "Budapest és környéke · ellenőrizendő",
+    "date": "",
+    "dateLabel": "Koncerthír · időpont a forrásban",
+    "desc": "Új koncert- vagy jegyhír. A pontos dátumot, helyszínt és jegyértékesítést a szervezőnél ellenőrizd. Ez nem igazolt jegykészlet.",
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOaUhkamZsT0E5VHU5NjlZYjIyaG1VUzduSEo2bzdFTlYteHlWWmNsMXlqSXpId0wwR2lsZVlnRUV5bl9iWlZGYk5Za3JlNmtLaHVKcjdvU1k5STJnWkdrN25hSVZDSktTQnAwS0pMWFh0ODEyT3c4OXF0WTREUTJ4ckY5dVRoWU9UMmFEblUtdDdiZDh1bnU5dWFtYWRHTFpBTmZDVzR3cW0?oc=5",
+    "score": 75,
+    "discovered": "2026-11-29",
+    "ticketStatus": "unknown",
+    "source": "Google News RSS · ellenőrizetlen hírtalálat",
+    "dataQuality": "news",
+    "linkStatus": "news_link",
+    "directEventLink": false,
+    "linkCheckedOn": null,
+    "eventVerified": false
+  },
+  {
+    "id": "concert-818b2de40df8ed3e",
+    "title": "Naturally 7 a Müpában: egy a cappella koncert, amelyen a hangszerek is emberi hangból szólnak",
+    "kind": "koncert",
+    "where": "Budapest és környéke · ellenőrizendő",
+    "date": "",
+    "dateLabel": "Koncerthír · időpont a forrásban",
+    "desc": "Új koncert- vagy jegyhír. A pontos dátumot, helyszínt és jegyértékesítést a szervezőnél ellenőrizd. Ez nem igazolt jegykészlet.",
+    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOQ3ZfQVdYd0hOSkctNkJOMFV0UkNiZmQ0RE8ydWpUakg3aE1BdnJJeHJjbGxDSExEeGkwTXhfdTZQc3N6WUZOMy1tYnE5VVpXMU11bmEyNTlxTmFtQ2JLSmd3VzRLM0pUV3I2Rkd3N1docjVjUXhJUFBaRWszaXgzZGVYblVTU2U4cFI0YkFtM2Q1NnNFMjhwckZqc2RjUDlSX0ZCdER2WlliLTBLVDM3YUg4RkRpdUF1eGlvVFhHaU9qd0VaUXpsaWFIZ2Q?oc=5",
+    "score": 75,
+    "discovered": "2026-11-29",
+    "ticketStatus": "unknown",
+    "source": "Google News RSS · ellenőrizetlen hírtalálat",
+    "dataQuality": "news",
+    "linkStatus": "news_link",
+    "directEventLink": false,
+    "linkCheckedOn": null,
+    "eventVerified": false
   }
 ]
