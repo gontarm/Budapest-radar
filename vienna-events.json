@@ -156,6 +156,27 @@
     "eventVerified": false
   },
   {
+    "id": "radar-topic-vienna-afc3e68370cd8ad043",
+    "title": "Dauerausstellung: Gesellschafts- und Wirtschaftsmuseum erklärt die Welt in Piktogrammen",
+    "kind": "élmény",
+    "interestTopics": [
+      "tortenelem"
+    ],
+    "where": "Wien · helyszín ellenőrizendő",
+    "date": "",
+    "dateLabel": "Témafigyelő hírtalálat · időpont a forrásban",
+    "desc": "Témához kapcsolódó hírtalálat, nem ellenőrzött esemény. Nyisd meg a forrást és ellenőrizd a helyszínt, az időpontot és a részvételt.",
+    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPc2RnZDh1SzlqTk9TaUlHZHBLN2NQaERRYnpFX0xaTW1UeW5feTI5MmVkNDBrZkYtX3gtZG04a3I3TXBlNHlWcEdZQTFPejhmZGlObzNCVHZHdklXX0Q2ZEtBS19STGVMWWx3czRTd2xaWDhzVHpaa01OZmoxbnB3eGl4dFZkdHRHUVl4OHpaU1ZUTnMtMVprcFNxOWs1MUNlV0lsTnhVYXVFay1QUHdYMzZiNWtpRndyQWlNQldrOTZVbFZu?oc=5",
+    "score": 63,
+    "discovered": "2026-11-30",
+    "source": "Tematikus Google News RSS · nem ellenőrzött programjelölt",
+    "dataQuality": "news",
+    "linkStatus": "news_link",
+    "directEventLink": false,
+    "linkCheckedOn": null,
+    "eventVerified": false
+  },
+  {
     "id": "radar-topic-vienna-5530e95c5cabd7a8e8",
     "title": "Aktuelle Wiener Ausstellungen im Überblick: Die Welt mit anderen Augen sehen",
     "kind": "élmény",

@@ -152,6 +152,25 @@
     "eventVerified": false
   },
   {
+    "id": "vienna-stadthalle-ba5a7683678b51f",
+    "title": "BONEZ MC & RAF CAMORA",
+    "kind": "koncert",
+    "genre": "hiphop",
+    "where": "Wiener Stadthalle, Hall D · Roland-Rainer-Platz 1, 1150 Wien",
+    "date": "2026-12-14",
+    "dateLabel": "14.12.2026 · pontos kezdés a forrásban",
+    "desc": "A Wiener Stadthalle hivatalos naptárában meghirdetett esemény. A jegyárat és az elérhetőséget a szervezőnél ellenőrizd.",
+    "url": "https://www.stadthalle.com/en/events/all-events/print",
+    "source": "Wiener Stadthalle – hivatalos rendezvénynaptár",
+    "score": 82,
+    "discovered": "2026-11-30",
+    "dataQuality": "scheduled",
+    "linkStatus": "reachable",
+    "directEventLink": false,
+    "linkCheckedOn": "2026-11-30",
+    "eventVerified": false
+  },
+  {
     "id": "vienna-stadthalle-1ccff4139bdb129",
     "title": "Nimo",
     "kind": "koncert",
