@@ -27,6 +27,15 @@
     "note": "Nem ellenőrzött hírtalálat. A hely neve, pontos címe és működése még igazolandó."
   },
   {
+    "id": "food-lead-c843190f2066351514",
+    "city": "vienna",
+    "headline": "100 Baguettes um 1 Euro – Bageterie Boulevard eröffnet ersten Standort in Wien - Heute",
+    "articleUrl": "https://news.google.com/rss/articles/CBMijwFBVV95cUxObVg0N1NMZWJKa0ZqOVF4U0hGaVJSeWRYSDhjR3ltbzFPdjB1clctNGtwU1dPNmwxd2h2TDd1MV9HSWUtRXZEdlVjV0JZRlBvelptNUlUYlpXY20yWEVrUTAzRnJLTGQtQmRfSE5BRjV0aXRPM19uZ29mNVJQaDM0S1RybFR5eHl5R01PTXY3RQ?oc=5",
+    "published": "2026-11-30",
+    "status": "candidate",
+    "note": "Nem ellenőrzött hírtalálat. A hely neve, pontos címe és működése még igazolandó."
+  },
+  {
     "id": "food-lead-c60aa1555239e805ce",
     "city": "budapest",
     "headline": "Új éttermek, újranyitó régi kedvencek – 7 étterem, amit érdemes felfedezni Budapesten - | hvg.hu",
@@ -689,60 +698,6 @@
     "headline": "Újabb ikonikus étterem húzza le a rolót Budapesten: karácsonyig várja a vendégeket - Mindmegette.hu",
     "articleUrl": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5GYVNyTk02SVNBX2oza05DSE5UeEN0aV9QYXIyS0dDZ290bGtKaUJmVTVqdVVoWVRrcHJjM3VIdnZBb0l3UFRoZHczaTZ1RHg3NnlodUlKZDE1NTlKWE5LYXVody1IaXBENFZ3?oc=5",
     "published": "2026-11-10",
-    "status": "candidate",
-    "note": "Nem ellenőrzött hírtalálat. A hely neve, pontos címe és működése még igazolandó."
-  },
-  {
-    "id": "food-lead-eac283061f8b32cf52",
-    "city": "budapest",
-    "headline": "A menő bistro amit ismerned kell és az olasz luxuscukrászda spéci élménye – novemberi gasztroújdonságok - marieclaire.hu",
-    "articleUrl": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZ3h5Z3BaR0lrWWlDQWZYa2tMangweFFGblhMeUVjaUFNdHAyVHpmQWNOSzhfMmRQUEotWTF4NFhxOENOTTMwNExiNUtZNmZWVm5vUlRXQWdnSHdhcktUd0ZuR0Z5b3k2bkdROHgxeGR3WktFQUpRSE9SRGlyQUl3VmhGOWl5S2tlczE1MWpYVVE1MG5GaFMxS2thWm83Zw?oc=5",
-    "published": "2026-11-09",
-    "status": "candidate",
-    "note": "Nem ellenőrzött hírtalálat. A hely neve, pontos címe és működése még igazolandó."
-  },
-  {
-    "id": "food-lead-bc82ed1b1572570ef9",
-    "city": "vienna",
-    "headline": "Fettuccine mit Kaviar am Tisch: Das Restaurant Cara wird am 5. Dezember im - La Revue des Hôtels",
-    "articleUrl": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9HelAyNUJWeHZIWlljVUMtNGNZeUR2bGVDVWVodTA2X2VjbmFTdGo3Q0NTc2FiRFNjV3JheU5ybmpjNDF2aThPblFlOVRlNldrUXpzMVUwMFFfR25NekhHekFYS1ZTNm5ZTzU3SWRNR2hBTjBmSkVLN1VVU19JYmc?oc=5",
-    "published": "2026-11-09",
-    "status": "candidate",
-    "note": "Nem ellenőrzött hírtalálat. A hely neve, pontos címe és működése még igazolandó."
-  },
-  {
-    "id": "food-lead-ed276eda0fe97c5b8f",
-    "city": "budapest",
-    "headline": "Új különleges hely nyílt Budapest szívében: étterem és kortárs művészet találkozik a Lizzie-ben - RTL.hu",
-    "articleUrl": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE12M3RlU09mc2dNd3U0aUpEbGt6YW5zX1l6TFFHdXI0ZjZFTFlSakpOeFlFQ3BlaGdlWk1fRW1tdE5SdmZLWExGNjAyWm1hc2lYcXhHeXdOeWFSZGw2RHJIRzh2dXpuVzNf?oc=5",
-    "published": "2026-11-09",
-    "status": "candidate",
-    "note": "Nem ellenőrzött hírtalálat. A hely neve, pontos címe és működése még igazolandó."
-  },
-  {
-    "id": "food-lead-349f696e0674dc273a",
-    "city": "vienna",
-    "headline": "Ganztagesbar Luma eröffnet in Wien mit Blick auf die Donau - Falstaff",
-    "articleUrl": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPRlhMNUJ6WjhvTS1ZTDM4WTdZQzBWa05SVVNUTGJZZGUwdFdrQ0ZFLThRdlhlSTdXaHc5X3pucHFxYkpzV2pKcnlnUm00ZmEyVm9nbUtiWmptWkx0YUZxZkY1ejlLVXc1YnhmS2h1REhYcG9DODRKX1VVQjhJbXVsNFBFRExFYXB0THVScmllZEFyVGRkV0w4?oc=5",
-    "published": "2026-11-09",
-    "status": "candidate",
-    "note": "Nem ellenőrzött hírtalálat. A hely neve, pontos címe és működése még igazolandó."
-  },
-  {
-    "id": "food-lead-fc5528c7f6a31ffc8f",
-    "city": "vienna",
-    "headline": "Fettuccine mit Kaviar am Tisch: Das Restaurant Cara wird am 5. Dezember im Hotel de la Ville in Rom eröffnen - La Revue des Hôtels",
-    "articleUrl": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9HelAyNUJWeHZIWlljVUMtNGNZeUR2bGVDVWVodTA2X2VjbmFTdGo3Q0NTc2FiRFNjV3JheU5ybmpjNDF2aThPblFlOVRlNldrUXpzMVUwMFFfR25NekhHekFYS1ZTNm5ZTzU3SWRNR2hBTjBmSkVLN1VVU19JYmc?oc=5",
-    "published": "2026-11-09",
-    "status": "candidate",
-    "note": "Nem ellenőrzött hírtalálat. A hely neve, pontos címe és működése még igazolandó."
-  },
-  {
-    "id": "food-lead-b0849ea4f07267ba3b",
-    "city": "vienna",
-    "headline": "Neueröffnungen in Wien: Neue Lokale für den Herbst - oe24",
-    "articleUrl": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQOUVWU0twek96aEEzenFvcXMzSVZNRmV2TXlySHhGU2xaS1ZRZzV5RjRFb1hld3ZaVDU0SFVzVHVEVHdUVkNKWnJiT0VfLU9zREtMRldpdUEtQzVGY2Q5SWJzRUFiaGloY0d2VmowSlBSakJ5MC1ZSGZPUXJKUXdKdUNjNzFkN3dXTTVz0gGQAUFVX3lxTE90X3pseVhlVllsNTdFLWd6VzFYdVdPNnlpUEw3LVdLZDlObjlrYmRscHlyTnlYUEg3TnZXcmRwNVBqNHJhSHZPRFFYdjNUUlpZNFpSZXdKNktNU3Bnc01UeG02bGpxYXZKZEFseXplNUtDWFlzSFYwR2ZLcEstcGVsOU5nTU1JZ3c2bGJscWtSLQ?oc=5",
-    "published": "2026-11-09",
     "status": "candidate",
     "note": "Nem ellenőrzött hírtalálat. A hely neve, pontos címe és működése még igazolandó."
   }
