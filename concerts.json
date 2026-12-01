@@ -1553,5 +1553,24 @@
     "directEventLink": false,
     "linkCheckedOn": null,
     "eventVerified": false
+  },
+  {
+    "id": "concert-8b2847654bcd8617",
+    "title": "Advent Óbudán 2026: karácsonyi vásár, ingyenes koncertek és korcsolyázás a Fő téren",
+    "kind": "koncert",
+    "where": "Budapest és környéke · ellenőrizendő",
+    "date": "",
+    "dateLabel": "Koncerthír · időpont a forrásban",
+    "desc": "Új koncert- vagy jegyhír. A pontos dátumot, helyszínt és jegyértékesítést a szervezőnél ellenőrizd. Ez nem igazolt jegykészlet.",
+    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNa1BaeWx2WFdkbW1LYWljWE1tQ0Y2cWFmbDZhSXJZc2VSLVZvRllBcFRac2t6V0lRVnhOaHF1czFLMFMxNm1SclNOMVpQT1RMbGJFdnFHcFIxT0p5QWhFNWh5S3k5aTRfRmNXRktvaXZILXVoYzA0bi1uaDJ5YUFXVnIweHpETElCTTNtclJoVlNVR3Q2cW1vSEFRZG9OOV8yYVQ0UGdleHdiNFZadWVoZDIzWEVVbnRyZUl5U0VRUQ?oc=5",
+    "score": 75,
+    "discovered": "2026-12-01",
+    "ticketStatus": "unknown",
+    "source": "Google News RSS · ellenőrizetlen hírtalálat",
+    "dataQuality": "news",
+    "linkStatus": "news_link",
+    "directEventLink": false,
+    "linkCheckedOn": null,
+    "eventVerified": false
   }
 ]
