@@ -1572,5 +1572,24 @@
     "directEventLink": false,
     "linkCheckedOn": null,
     "eventVerified": false
+  },
+  {
+    "id": "concert-c2c1e17f393ace4e",
+    "title": "Joe Bonamassa 2027-ben az Olympiában koncertezik: indul a jegyértékesítés",
+    "kind": "koncert",
+    "where": "Budapest és környéke · ellenőrizendő",
+    "date": "",
+    "dateLabel": "Koncerthír · időpont a forrásban",
+    "desc": "Új koncert- vagy jegyhír. A pontos dátumot, helyszínt és jegyértékesítést a szervezőnél ellenőrizd. Ez nem igazolt jegykészlet.",
+    "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxQRzU5NkJBSVM4bE4tYTJqNjNzWTUyaEUxM1NaTXliOGZlM2ZxM0gxV2FFQ25URFhrQ0F3VzM0X0x3TTN1ZzRvZWFtQTRyYmZiemlzMWkzYUdFLThmRVFvc1BLWGhPbnFQVkUzQ05NMUtBLThhUXZmS2poLWVmc0hFSEZVcmJyRWprWnd6U01hVWE1aUEtQkM4N0d1ejJHb1o5VVJrclZuSHdWUkxTOXRUXzE0VUNRdmNCRHBnbENQRGhkVHI1SWN2a1VFSkh2N1R5NUJiWWtld0RydFI5SDhOQXlVV2dlbFFPUTlsMVlvSDVlNEpET1h5bmF5WktkdG1uZEZWUXRYbXVWZXEzMms1VjJjN1lQaHRobUE?oc=5",
+    "score": 75,
+    "discovered": "2026-12-01",
+    "ticketStatus": "unknown",
+    "source": "Google News RSS · ellenőrizetlen hírtalálat",
+    "dataQuality": "news",
+    "linkStatus": "news_link",
+    "directEventLink": false,
+    "linkCheckedOn": null,
+    "eventVerified": false
   }
 ]
