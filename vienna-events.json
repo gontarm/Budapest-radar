@@ -72,6 +72,24 @@
     "eventVerified": false
   },
   {
+    "id": "vienna-news-d0b5873201a3066d",
+    "title": "Führung \"Nows\" am 15.12.2026 in Heidelberg",
+    "kind": "élmény",
+    "where": "Wien · helyszín ellenőrizendő",
+    "date": "",
+    "dateLabel": "Friss hírtalálat · időpont a forrásban",
+    "desc": "Bécsi programhír, nem ellenőrzött esemény. A dátum, a helyszín és a jegyadatok a forrásnál ellenőrizendők.",
+    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBmcWlhWFhUem5MSzUwUnpheWZxYVM0UkJ5Wm95LW1FWVJOdTI3TEZNQ1pfRFI4RmM2Y0pQWUhxZzZXYUdudk1QYUNzdEsyTDhjS09ISEgxQTE5TGRBNHJoNFVRNERweXNaRHc?oc=5",
+    "score": 60,
+    "discovered": "2026-12-02",
+    "source": "Google News RSS · ellenőrizetlen hírtalálat",
+    "dataQuality": "news",
+    "linkStatus": "news_link",
+    "directEventLink": false,
+    "linkCheckedOn": null,
+    "eventVerified": false
+  },
+  {
     "id": "radar-topic-vienna-5530e95c5cabd7a8e8",
     "title": "Aktuelle Wiener Ausstellungen im Überblick: Die Welt mit anderen Augen sehen",
     "kind": "élmény",
