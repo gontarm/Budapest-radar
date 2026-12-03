@@ -722,6 +722,25 @@
     "eventVerified": false
   },
   {
+    "id": "vienna-stadthalle-03fad201baa185d",
+    "title": "JODOKCELLO",
+    "kind": "koncert",
+    "genre": "klasszikus",
+    "where": "Wiener Stadthalle, Hall F · Roland-Rainer-Platz 1, 1150 Wien",
+    "date": "2028-02-05",
+    "dateLabel": "05.02.2028 · pontos kezdés a forrásban",
+    "desc": "A Wiener Stadthalle hivatalos naptárában meghirdetett esemény. A jegyárat és az elérhetőséget a szervezőnél ellenőrizd.",
+    "url": "https://www.stadthalle.com/en/events/all-events/print",
+    "source": "Wiener Stadthalle – hivatalos rendezvénynaptár",
+    "score": 82,
+    "discovered": "2026-12-03",
+    "dataQuality": "scheduled",
+    "linkStatus": "reachable",
+    "directEventLink": false,
+    "linkCheckedOn": "2026-12-03",
+    "eventVerified": false
+  },
+  {
     "id": "vienna-stadthalle-c7dd1d3c76300c2",
     "title": "Der kleine Prinz",
     "kind": "koncert",
