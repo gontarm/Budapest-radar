@@ -1897,5 +1897,43 @@
     "directEventLink": false,
     "linkCheckedOn": null,
     "eventVerified": false
+  },
+  {
+    "id": "concert-aee14de6e1083cd0",
+    "title": "December 7-én indul a jegyértékesítés Jennifer Lopez budapesti koncertjére, már 20 ezer forintért is megnézhetjük az énekesnőt",
+    "kind": "koncert",
+    "where": "Budapest és környéke · ellenőrizendő",
+    "date": "",
+    "dateLabel": "Koncerthír · időpont a forrásban",
+    "desc": "Új koncert- vagy jegyhír. A pontos dátumot, helyszínt és jegyértékesítést a szervezőnél ellenőrizd. Ez nem igazolt jegykészlet.",
+    "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPb1JQRU5hRmtKYjNfN1ZNZ0Q4ZEhaX2paT1d2MW4tSlNRU1VjUmVINnlSNmRyRU5oOXhDLVZaTlFWbDNFSXI5M1FwNEVQZGNOQWgwSXdPSEVOQUd5Mm92YWhEcndlVVZuUXBmdUdlaElWWGVBa2tvRXN4d3ZrWlhUazczbHcxUjFIQVhpeFl1dkVYY3poc1RJWVl6ODZnWEU4S294T1NTU3E1LXRuZGpoc3R5YWRQY3JCOXJSRDRzdUhUa2x4V1dIdU5ZM1Q3M2llY1JiZ09KS21Va3U3SE54a1FlZC05aXJ4Y2I4?oc=5",
+    "score": 75,
+    "discovered": "2026-12-04",
+    "ticketStatus": "unknown",
+    "source": "Google News RSS · ellenőrizetlen hírtalálat",
+    "dataQuality": "news",
+    "linkStatus": "news_link",
+    "directEventLink": false,
+    "linkCheckedOn": null,
+    "eventVerified": false
+  },
+  {
+    "id": "concert-399c0836ada2730a",
+    "title": "Koncertjegyek ajándékba – Karácsonyi akciót hirdet a Live Nation",
+    "kind": "koncert",
+    "where": "Budapest és környéke · ellenőrizendő",
+    "date": "",
+    "dateLabel": "Koncerthír · időpont a forrásban",
+    "desc": "Új koncert- vagy jegyhír. A pontos dátumot, helyszínt és jegyértékesítést a szervezőnél ellenőrizd. Ez nem igazolt jegykészlet.",
+    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQb0tRQnVMTWtDVE5hWF94NVJ1Qm1nSVFXRmUyTXB6TzMtcmhHNWtvLW8xbVhEVmtnN3NTVnRBS25kUGlseEpaYW9zRXZGYUpGazZpMDJzSV9qaWVvVUR1NG81NVZNTG1RVGwzY19uOXhTWFlTS1A5WUVtejlQLTJ2R2xCdkdJdVJrY0E?oc=5",
+    "score": 75,
+    "discovered": "2026-12-04",
+    "ticketStatus": "unknown",
+    "source": "Google News RSS · ellenőrizetlen hírtalálat",
+    "dataQuality": "news",
+    "linkStatus": "news_link",
+    "directEventLink": false,
+    "linkCheckedOn": null,
+    "eventVerified": false
   }
 ]
