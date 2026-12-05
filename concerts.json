@@ -1897,5 +1897,24 @@
     "directEventLink": false,
     "linkCheckedOn": null,
     "eventVerified": false
+  },
+  {
+    "id": "concert-70e8793d4d7e458c",
+    "title": "A Triangle des Bermudes 2028-ra koncertet jelentett be a Stade de France-ba.",
+    "kind": "koncert",
+    "where": "Budapest és környéke · ellenőrizendő",
+    "date": "",
+    "dateLabel": "Koncerthír · időpont a forrásban",
+    "desc": "Új koncert- vagy jegyhír. A pontos dátumot, helyszínt és jegyértékesítést a szervezőnél ellenőrizd. Ez nem igazolt jegykészlet.",
+    "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxNWG1VTEhmZFZhWktfOHhLSjlrcWVZNGFJSTEzMzVtVXlfY1VmVWwtMGRQd01HRmRzc3BaZWNZR0tPa21UbDRoakEzYURNZWYwSk91dkI4NmhYcXc3a0UxZDNteWV1MEdmTlNnM0xfLWNTbVk4X2htZ0Y0NnlGYzN3R1ZGUG5DdVhGWi1UWEdaZzFMOFl3MHREUXpaVFFZN0ZuUGtTUVh5THdWWnFzaHFXaU1NU0NVRUVPc1dtRlZfU280Rk9pRGlxMnRTNk9ULUEtdktMMFZHdURoWmxHMmJic2prV0pjbXBNWVRhMHBPUEdoT1ctSUhwVURFWGYwVnIwckYwMnlUYUlTbXBCODVSeA?oc=5",
+    "score": 75,
+    "discovered": "2026-12-05",
+    "ticketStatus": "unknown",
+    "source": "Google News RSS · ellenőrizetlen hírtalálat",
+    "dataQuality": "news",
+    "linkStatus": "news_link",
+    "directEventLink": false,
+    "linkCheckedOn": null,
+    "eventVerified": false
   }
 ]
