@@ -54,6 +54,27 @@
     "eventVerified": false
   },
   {
+    "id": "radar-topic-vienna-5530e95c5cabd7a8e8",
+    "title": "Aktuelle Wiener Ausstellungen im Überblick: Die Welt mit anderen Augen sehen",
+    "kind": "élmény",
+    "interestTopics": [
+      "tortenelem"
+    ],
+    "where": "Wien · helyszín ellenőrizendő",
+    "date": "",
+    "dateLabel": "Témafigyelő hírtalálat · időpont a forrásban",
+    "desc": "Témához kapcsolódó hírtalálat, nem ellenőrzött esemény. Nyisd meg a forrást és ellenőrizd a helyszínt, az időpontot és a részvételt.",
+    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE51c25BQlo2SlFaYmNENVZ4Q2lFRllGcjBIckhUd1g4dnhnUUE0MEFUNnBVbThvTnA2d0VHZ0Iwc3FieUZ0UUd6V0RzSWUydU5GU1J1bTVwUUVZVEJRbTJ4ZFF1TmdaNVN2RExMRFhDSlNIM1FIOW5wNXNITQ?oc=5",
+    "score": 63,
+    "discovered": "2026-12-06",
+    "source": "Tematikus Google News RSS · nem ellenőrzött programjelölt",
+    "dataQuality": "news",
+    "linkStatus": "news_link",
+    "directEventLink": false,
+    "linkCheckedOn": null,
+    "eventVerified": false
+  },
+  {
     "id": "radar-topic-vienna-afc3e68370cd8ad043",
     "title": "Dauerausstellung: Gesellschafts- und Wirtschaftsmuseum erklärt die Welt in Piktogrammen",
     "kind": "élmény",
@@ -172,27 +193,6 @@
     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPU012SjB4TWsyXzJvUkdRcUZtbW5BcGhvdGc3LWQ2cUh6b1dLU0xVa0F4MEZLdlBadUh3Y0dkb180VHBlTHdyeWh5aGp5N3JRRExvQUw0OUpHZHRlRXZZVHNybWRLeWt2Ny1vNHlqV2VYNk16OEE0ekxtQ3YzOTlZbDd6Sm1fUXhQcE53ZVQtdUxhUFoxVWVZ?oc=5",
     "score": 63,
     "discovered": "2026-12-05",
-    "source": "Tematikus Google News RSS · nem ellenőrzött programjelölt",
-    "dataQuality": "news",
-    "linkStatus": "news_link",
-    "directEventLink": false,
-    "linkCheckedOn": null,
-    "eventVerified": false
-  },
-  {
-    "id": "radar-topic-vienna-5530e95c5cabd7a8e8",
-    "title": "Aktuelle Wiener Ausstellungen im Überblick: Die Welt mit anderen Augen sehen",
-    "kind": "élmény",
-    "interestTopics": [
-      "tortenelem"
-    ],
-    "where": "Wien · helyszín ellenőrizendő",
-    "date": "",
-    "dateLabel": "Témafigyelő hírtalálat · időpont a forrásban",
-    "desc": "Témához kapcsolódó hírtalálat, nem ellenőrzött esemény. Nyisd meg a forrást és ellenőrizd a helyszínt, az időpontot és a részvételt.",
-    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE51c25BQlo2SlFaYmNENVZ4Q2lFRllGcjBIckhUd1g4dnhnUUE0MEFUNnBVbThvTnA2d0VHZ0Iwc3FieUZ0UUd6V0RzSWUydU5GU1J1bTVwUUVZVEJRbTJ4ZFF1TmdaNVN2RExMRFhDSlNIM1FIOW5wNXNITQ?oc=5",
-    "score": 63,
-    "discovered": "2026-12-03",
     "source": "Tematikus Google News RSS · nem ellenőrzött programjelölt",
     "dataQuality": "news",
     "linkStatus": "news_link",

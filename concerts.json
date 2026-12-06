@@ -1879,5 +1879,24 @@
     "directEventLink": false,
     "linkCheckedOn": null,
     "eventVerified": false
+  },
+  {
+    "id": "concert-cc200cba48cf35ac",
+    "title": "Neoton koncert 2026 - Jegyek és helyszínek itt!",
+    "kind": "koncert",
+    "where": "Budapest és környéke · ellenőrizendő",
+    "date": "",
+    "dateLabel": "Koncerthír · időpont a forrásban",
+    "desc": "Új koncert- vagy jegyhír. A pontos dátumot, helyszínt és jegyértékesítést a szervezőnél ellenőrizd. Ez nem igazolt jegykészlet.",
+    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPUjdTelVQMm13LS1sbmZvVV9vbDZNRGEtaVF5Wmt3Q1NwQnJUejgwcTR2bnlwRWVuSXFWSURGUk5BbnRXNXV4a3RXdHpFSkZjYlBvalFpWmg3Z1VrVlpWbXlxVFhDMVppQWdGckpfbGpwYlRQVUp6ZG95ek1PVldYag?oc=5",
+    "score": 75,
+    "discovered": "2026-12-06",
+    "ticketStatus": "unknown",
+    "source": "Google News RSS · ellenőrizetlen hírtalálat",
+    "dataQuality": "news",
+    "linkStatus": "news_link",
+    "directEventLink": false,
+    "linkCheckedOn": null,
+    "eventVerified": false
   }
 ]
