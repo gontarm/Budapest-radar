@@ -36,6 +36,24 @@
     "eventVerified": false
   },
   {
+    "id": "vienna-news-a08076523910e860",
+    "title": "„Das ist die Magie des Museums: gleichzeitig Wissen und Emotionen vermitteln“",
+    "kind": "design",
+    "where": "Wien · helyszín ellenőrizendő",
+    "date": "",
+    "dateLabel": "Friss hírtalálat · időpont a forrásban",
+    "desc": "Bécsi programhír, nem ellenőrzött esemény. A dátum, a helyszín és a jegyadatok a forrásnál ellenőrizendők.",
+    "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNX1lXcmJlaDdQWG1mSHRzWDNaS3hjQmQ3U2p4SUgyUWp3MVZrRDFjaDE1b3FIQkVrRmxTN1F5WDdaLVNVelBiMExhU05oSFBhbWo3YVRuU2dUQmxxN1RNTUQ4ZHhaRGtmUmhFWC1falQ5eDdSNHNXQWN2Y1FWR0tpN3g1S1JWQ2JnY3Q4SWhsU0FLeVhUR0YwWWJSQWdwdVBwOFRNLV9IcDdoVklqNnVFOUUtV05OTUt4cTFyRGhGQk9jRGN3WmNtWmhBVFVnUG1MRVdVMkZnOGhVdTVtM2lV?oc=5",
+    "score": 60,
+    "discovered": "2026-12-08",
+    "source": "Google News RSS · ellenőrizetlen hírtalálat",
+    "dataQuality": "news",
+    "linkStatus": "news_link",
+    "directEventLink": false,
+    "linkCheckedOn": null,
+    "eventVerified": false
+  },
+  {
     "id": "radar-topic-vienna-5530e95c5cabd7a8e8",
     "title": "Aktuelle Wiener Ausstellungen im Überblick: Die Welt mit anderen Augen sehen",
     "kind": "élmény",
