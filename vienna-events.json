@@ -96,6 +96,27 @@
     "eventVerified": false
   },
   {
+    "id": "radar-topic-vienna-b83cc15ca7b543ce43",
+    "title": "29 Bewerbungen für die wirtschaftliche Geschäftsführung des KHM",
+    "kind": "élmény",
+    "interestTopics": [
+      "tortenelem"
+    ],
+    "where": "Wien · helyszín ellenőrizendő",
+    "date": "",
+    "dateLabel": "Témafigyelő hírtalálat · időpont a forrásban",
+    "desc": "Témához kapcsolódó hírtalálat, nem ellenőrzött esemény. Nyisd meg a forrást és ellenőrizd a helyszínt, az időpontot és a részvételt.",
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZGdCQWxsWHdJZE1qSFVkWnN2WXJ6d1ZQY3NYUjVybU9PbjR0YkxQQjhIalBWRzF4clo0bGxDRTAycHdibmpQWk1SY2VJdExtNS1JREEtZVhNMkJXZ3BMc2FiVDBtUGQzVlNsQTZaeHZGNTREcmZ4OU80eGVfZ0lFOGJUZVF3U0tNWXJDLURwcGlMT3NnLWI1Z3hmcWVORGRNbXVLSk1veFdMck1Ia1hjMEM0VQ?oc=5",
+    "score": 63,
+    "discovered": "2026-12-09",
+    "source": "Tematikus Google News RSS · nem ellenőrzött programjelölt",
+    "dataQuality": "news",
+    "linkStatus": "news_link",
+    "directEventLink": false,
+    "linkCheckedOn": null,
+    "eventVerified": false
+  },
+  {
     "id": "radar-topic-vienna-5530e95c5cabd7a8e8",
     "title": "Aktuelle Wiener Ausstellungen im Überblick: Die Welt mit anderen Augen sehen",
     "kind": "élmény",
