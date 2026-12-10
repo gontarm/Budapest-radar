@@ -2142,5 +2142,24 @@
     "directEventLink": false,
     "linkCheckedOn": null,
     "eventVerified": false
+  },
+  {
+    "id": "concert-620890969d55863e",
+    "title": "HUGEL a Grand Palais-ban 2027 januárjában: időpontok, jegyárak és a jegyértékesítés kezdete",
+    "kind": "koncert",
+    "where": "Budapest és környéke · ellenőrizendő",
+    "date": "",
+    "dateLabel": "Koncerthír · időpont a forrásban",
+    "desc": "Új koncert- vagy jegyhír. A pontos dátumot, helyszínt és jegyértékesítést a szervezőnél ellenőrizd. Ez nem igazolt jegykészlet.",
+    "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxQVk1hM1FZTjZGdmt0bzhiUEpMMEVFbFVSUU9oMzA3ZXpicU53Vk15NVEyZ09hZG94NVNxcTM5WkFVbTQ1RDRVUWE2T1FabWV3a2x6S1JoeGRxYUxUellMWGVqTmhFUy1OWUotem5YTlNCYjNCVnRHX0hwczhjOVlLLVpvRkIybkNGeE9heEVoMU9lUVhDVncwbFVJY1pnOFhZQ3c3UWR4ZHJPeTIxVXFXb2UyNWVHREVrTG45bmg3OU9uc1J2X0xMQ0c4Rktqc2t0aEJEajU1eEI2d2tCMkQ1Z2Z6OUxVTXczQXFoT3JxS1BKTmQ1UkVhR2lxYXBMeC1lYU10WEwxV2FUZS1wTGZZTTJIRQ?oc=5",
+    "score": 75,
+    "discovered": "2026-12-10",
+    "ticketStatus": "unknown",
+    "source": "Google News RSS · ellenőrizetlen hírtalálat",
+    "dataQuality": "news",
+    "linkStatus": "news_link",
+    "directEventLink": false,
+    "linkCheckedOn": null,
+    "eventVerified": false
   }
 ]

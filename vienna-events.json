@@ -96,6 +96,27 @@
     "eventVerified": false
   },
   {
+    "id": "radar-topic-vienna-647c77b238d8b6f41d",
+    "title": "Neue Ausstellung „Fokus! Jetzt! Maria Austria – Fotografin im Exil“",
+    "kind": "élmény",
+    "interestTopics": [
+      "tortenelem"
+    ],
+    "where": "Wien · helyszín ellenőrizendő",
+    "date": "",
+    "dateLabel": "Témafigyelő hírtalálat · időpont a forrásban",
+    "desc": "Témához kapcsolódó hírtalálat, nem ellenőrzött esemény. Nyisd meg a forrást és ellenőrizd a helyszínt, az időpontot és a részvételt.",
+    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNbVhKQXhiMlZDSk83UjZXOV9RblpKWGNVcDhiWU9Kd0Z5eF9zakM1TWFzdV9kWXRYYWs1MVl0bFhQMm5PdTBNeGxseXdYTGljaGNXdlVfWkx3T3NPRTNLUWJGRVJxQ1NjQlZsMUFQbkJuTnZnaFhKX0daWFp0X08zRzM4b1FZdjFTNlcweHVISFU4eUJkZlU0N08tdEtRN2c?oc=5",
+    "score": 63,
+    "discovered": "2026-12-10",
+    "source": "Tematikus Google News RSS · nem ellenőrzött programjelölt",
+    "dataQuality": "news",
+    "linkStatus": "news_link",
+    "directEventLink": false,
+    "linkCheckedOn": null,
+    "eventVerified": false
+  },
+  {
     "id": "radar-topic-vienna-9805cd582de2b78475",
     "title": "Neue Ausstellung in Wien: Auf der Suche nach dem „Eigenen im Fremden“",
     "kind": "élmény",
