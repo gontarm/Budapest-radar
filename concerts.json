@@ -2224,5 +2224,24 @@
     "directEventLink": false,
     "linkCheckedOn": null,
     "eventVerified": false
+  },
+  {
+    "id": "concert-c971db74cf42afa4",
+    "title": "Budapesten kezdi európai turnéját JUNHEE 2027-ben",
+    "kind": "koncert",
+    "where": "Budapest és környéke · ellenőrizendő",
+    "date": "",
+    "dateLabel": "Koncerthír · időpont a forrásban",
+    "desc": "Új koncert- vagy jegyhír. A pontos dátumot, helyszínt és jegyértékesítést a szervezőnél ellenőrizd. Ez nem igazolt jegykészlet.",
+    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOM05ZT0dVcDZuR0xhSVhENjVOc1FGc1AxZHVSZ3ZaU3BXd1V1bExEcjJYNFpaTUNweDAtWmVsX1N3RFpHY2RRS0thU1BGaWtvTTIwdkpMLTQxemxScGhyS3NzY1JRMHNOalA3cl9DWHRXVjA5QlNyY2pHRW0wU01NWk1GcklpaW9GdUJr?oc=5",
+    "score": 75,
+    "discovered": "2026-12-12",
+    "ticketStatus": "unknown",
+    "source": "Google News RSS · ellenőrizetlen hírtalálat",
+    "dataQuality": "news",
+    "linkStatus": "news_link",
+    "directEventLink": false,
+    "linkCheckedOn": null,
+    "eventVerified": false
   }
 ]
