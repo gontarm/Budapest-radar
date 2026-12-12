@@ -138,6 +138,27 @@
     "eventVerified": false
   },
   {
+    "id": "radar-topic-vienna-0c8a12dc934993a204",
+    "title": "Ein Horror-Drama, eine Ausstellung über Wiener Wohnkultur...",
+    "kind": "élmény",
+    "interestTopics": [
+      "tortenelem"
+    ],
+    "where": "Wien · helyszín ellenőrizendő",
+    "date": "",
+    "dateLabel": "Témafigyelő hírtalálat · időpont a forrásban",
+    "desc": "Témához kapcsolódó hírtalálat, nem ellenőrzött esemény. Nyisd meg a forrást és ellenőrizd a helyszínt, az időpontot és a részvételt.",
+    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOaldtc01mM2RNdktTeGtZMVNwVFB4blZOMUpNS055RXUxMG8wRWlHTlduR09yd25hdE15dHgtQ0dINzZoY3hSbjQxb054aGNrQl81Q3lnbFdlbTVYY0VFUjA4OE96eklBVjFhWVlSSWwtSWVOdHNUUG9XZkhwYWVWLWNuMXM3QnhJdy1nUkFhRWlmWjZ0RzhKVTFyVnhpOGhKTjlyRXl1dw?oc=5",
+    "score": 63,
+    "discovered": "2026-12-12",
+    "source": "Tematikus Google News RSS · nem ellenőrzött programjelölt",
+    "dataQuality": "news",
+    "linkStatus": "news_link",
+    "directEventLink": false,
+    "linkCheckedOn": null,
+    "eventVerified": false
+  },
+  {
     "id": "radar-topic-vienna-9805cd582de2b78475",
     "title": "Neue Ausstellung in Wien: Auf der Suche nach dem „Eigenen im Fremden“",
     "kind": "élmény",
