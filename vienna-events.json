@@ -54,6 +54,27 @@
     "eventVerified": false
   },
   {
+    "id": "radar-topic-vienna-23c5201dcc074530a3",
+    "title": "Neue KHM-Ausstellung: Jetzt hat auch Wien einen Bernini!",
+    "kind": "élmény",
+    "interestTopics": [
+      "tortenelem"
+    ],
+    "where": "Wien · helyszín ellenőrizendő",
+    "date": "",
+    "dateLabel": "Témafigyelő hírtalálat · időpont a forrásban",
+    "desc": "Témához kapcsolódó hírtalálat, nem ellenőrzött esemény. Nyisd meg a forrást és ellenőrizd a helyszínt, az időpontot és a részvételt.",
+    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPWEpIdzNTWHhCRDlNbXNqRWxpRllHeHZxQnJaNFY0eERHcEtUcTJvbUpfV0lIN19aeUlaV015aU1PXzJkU2JuZmZDdmtGQUJIM045U3dkV1dfZnZiZlNaVjUwdG5DT0d0OFdBdFFzM2RvWnc1Q3RMcm1FM2hkamppel9vZmxQaHM?oc=5",
+    "score": 63,
+    "discovered": "2026-12-13",
+    "source": "Tematikus Google News RSS · nem ellenőrzött programjelölt",
+    "dataQuality": "news",
+    "linkStatus": "news_link",
+    "directEventLink": false,
+    "linkCheckedOn": null,
+    "eventVerified": false
+  },
+  {
     "id": "radar-topic-vienna-08d32cb1ef18719c7c",
     "title": "Wien Museum: Eine Ausstellung, die auch der Stadt Wien den Spiegel vorhält",
     "kind": "élmény",
@@ -193,27 +214,6 @@
     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE51c25BQlo2SlFaYmNENVZ4Q2lFRllGcjBIckhUd1g4dnhnUUE0MEFUNnBVbThvTnA2d0VHZ0Iwc3FieUZ0UUd6V0RzSWUydU5GU1J1bTVwUUVZVEJRbTJ4ZFF1TmdaNVN2RExMRFhDSlNIM1FIOW5wNXNITQ?oc=5",
     "score": 63,
     "discovered": "2026-12-08",
-    "source": "Tematikus Google News RSS · nem ellenőrzött programjelölt",
-    "dataQuality": "news",
-    "linkStatus": "news_link",
-    "directEventLink": false,
-    "linkCheckedOn": null,
-    "eventVerified": false
-  },
-  {
-    "id": "radar-topic-vienna-23c5201dcc074530a3",
-    "title": "Neue KHM-Ausstellung: Jetzt hat auch Wien einen Bernini!",
-    "kind": "élmény",
-    "interestTopics": [
-      "tortenelem"
-    ],
-    "where": "Wien · helyszín ellenőrizendő",
-    "date": "",
-    "dateLabel": "Témafigyelő hírtalálat · időpont a forrásban",
-    "desc": "Témához kapcsolódó hírtalálat, nem ellenőrzött esemény. Nyisd meg a forrást és ellenőrizd a helyszínt, az időpontot és a részvételt.",
-    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPWEpIdzNTWHhCRDlNbXNqRWxpRllHeHZxQnJaNFY0eERHcEtUcTJvbUpfV0lIN19aeUlaV015aU1PXzJkU2JuZmZDdmtGQUJIM045U3dkV1dfZnZiZlNaVjUwdG5DT0d0OFdBdFFzM2RvWnc1Q3RMcm1FM2hkamppel9vZmxQaHM?oc=5",
-    "score": 63,
-    "discovered": "2026-12-07",
     "source": "Tematikus Google News RSS · nem ellenőrzött programjelölt",
     "dataQuality": "news",
     "linkStatus": "news_link",
