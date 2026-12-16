@@ -2238,5 +2238,43 @@
     "directEventLink": false,
     "linkCheckedOn": null,
     "eventVerified": false
+  },
+  {
+    "id": "concert-77f4c138f96df676",
+    "title": "Újévi koncert a Müpában!",
+    "kind": "koncert",
+    "where": "Budapest és környéke · ellenőrizendő",
+    "date": "",
+    "dateLabel": "Koncerthír · időpont a forrásban",
+    "desc": "Új koncert- vagy jegyhír. A pontos dátumot, helyszínt és jegyértékesítést a szervezőnél ellenőrizd. Ez nem igazolt jegykészlet.",
+    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQS0JyRWw0UjU1NXhiMUFGbEZRWE1hUHlENHY2QzF3SExpRWFyLTZETWMxelhRaFlZdFpGbzJNVkZTems2YjA3MWZxcE5QTmRXdjU0T3VDT0dFVnBxYm9yTFAtbzNJTnpKcTJqSVRKMnhzeF85Y0tPU21jTk16MEZLcnhDSmYtZw?oc=5",
+    "score": 75,
+    "discovered": "2026-12-16",
+    "ticketStatus": "unknown",
+    "source": "Google News RSS · ellenőrizetlen hírtalálat",
+    "dataQuality": "news",
+    "linkStatus": "news_link",
+    "directEventLink": false,
+    "linkCheckedOn": null,
+    "eventVerified": false
+  },
+  {
+    "id": "concert-47b2041eb5dcbfcd",
+    "title": "A Hogyan tudnék élni nélküled sztárja is fellép Demjén Ferenc ráadás Arénákoncertjén - Jegyek itt!",
+    "kind": "koncert",
+    "where": "Budapest és környéke · ellenőrizendő",
+    "date": "",
+    "dateLabel": "Koncerthír · időpont a forrásban",
+    "desc": "Új koncert- vagy jegyhír. A pontos dátumot, helyszínt és jegyértékesítést a szervezőnél ellenőrizd. Ez nem igazolt jegykészlet.",
+    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPbHMzQnQ1VnBPdExrc0tYOFUyNjNQQ3prMW9DZjlCSWJBdHhLbURVWVc0Q1IzOS12SW8tVTlPYUd0YTA1RFNCeXFhVmRzTnRIbHlKOHdCQ3JrOUpFbzlzZUZNSVRqUm02R1R0YllwRjktVjhHWDY1V1FvVUlUYmNkNU5TdzB5THZmLVFNdXpjZDE0cVJXLVhFMXc4dWZ6b0podE1HVzVwa2NLRTl6NmJNV3JqMDNxTDVDckYwdHd1REhUWHQz?oc=5",
+    "score": 75,
+    "discovered": "2026-12-16",
+    "ticketStatus": "unknown",
+    "source": "Google News RSS · ellenőrizetlen hírtalálat",
+    "dataQuality": "news",
+    "linkStatus": "news_link",
+    "directEventLink": false,
+    "linkCheckedOn": null,
+    "eventVerified": false
   }
 ]
