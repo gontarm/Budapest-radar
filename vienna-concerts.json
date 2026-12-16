@@ -13,7 +13,7 @@
     "score": 82,
     "discovered": "2026-12-15",
     "dataQuality": "scheduled",
-    "linkStatus": "uncertain",
+    "linkStatus": "reachable",
     "directEventLink": false,
     "linkCheckedOn": "2026-12-16",
     "eventVerified": false
@@ -32,7 +32,7 @@
     "score": 82,
     "discovered": "2026-12-16",
     "dataQuality": "scheduled",
-    "linkStatus": "uncertain",
+    "linkStatus": "reachable",
     "directEventLink": false,
     "linkCheckedOn": "2026-12-16",
     "eventVerified": false
@@ -51,7 +51,7 @@
     "score": 82,
     "discovered": "2026-12-16",
     "dataQuality": "scheduled",
-    "linkStatus": "uncertain",
+    "linkStatus": "reachable",
     "directEventLink": false,
     "linkCheckedOn": "2026-12-16",
     "eventVerified": false
@@ -70,7 +70,7 @@
     "score": 82,
     "discovered": "2026-12-16",
     "dataQuality": "scheduled",
-    "linkStatus": "uncertain",
+    "linkStatus": "reachable",
     "directEventLink": false,
     "linkCheckedOn": "2026-12-16",
     "eventVerified": false
@@ -89,7 +89,7 @@
     "score": 82,
     "discovered": "2026-12-16",
     "dataQuality": "scheduled",
-    "linkStatus": "uncertain",
+    "linkStatus": "reachable",
     "directEventLink": false,
     "linkCheckedOn": "2026-12-16",
     "eventVerified": false
@@ -108,7 +108,7 @@
     "score": 82,
     "discovered": "2026-12-16",
     "dataQuality": "scheduled",
-    "linkStatus": "uncertain",
+    "linkStatus": "reachable",
     "directEventLink": false,
     "linkCheckedOn": "2026-12-16",
     "eventVerified": false
@@ -127,7 +127,7 @@
     "score": 82,
     "discovered": "2026-12-16",
     "dataQuality": "scheduled",
-    "linkStatus": "uncertain",
+    "linkStatus": "reachable",
     "directEventLink": false,
     "linkCheckedOn": "2026-12-16",
     "eventVerified": false
@@ -146,7 +146,7 @@
     "score": 82,
     "discovered": "2026-12-16",
     "dataQuality": "scheduled",
-    "linkStatus": "uncertain",
+    "linkStatus": "reachable",
     "directEventLink": false,
     "linkCheckedOn": "2026-12-16",
     "eventVerified": false
@@ -165,7 +165,7 @@
     "score": 82,
     "discovered": "2026-12-16",
     "dataQuality": "scheduled",
-    "linkStatus": "uncertain",
+    "linkStatus": "reachable",
     "directEventLink": false,
     "linkCheckedOn": "2026-12-16",
     "eventVerified": false
@@ -184,7 +184,7 @@
     "score": 82,
     "discovered": "2026-12-16",
     "dataQuality": "scheduled",
-    "linkStatus": "uncertain",
+    "linkStatus": "reachable",
     "directEventLink": false,
     "linkCheckedOn": "2026-12-16",
     "eventVerified": false
@@ -203,7 +203,7 @@
     "score": 82,
     "discovered": "2026-12-16",
     "dataQuality": "scheduled",
-    "linkStatus": "uncertain",
+    "linkStatus": "reachable",
     "directEventLink": false,
     "linkCheckedOn": "2026-12-16",
     "eventVerified": false
@@ -222,7 +222,7 @@
     "score": 82,
     "discovered": "2026-12-16",
     "dataQuality": "scheduled",
-    "linkStatus": "uncertain",
+    "linkStatus": "reachable",
     "directEventLink": false,
     "linkCheckedOn": "2026-12-16",
     "eventVerified": false
@@ -241,7 +241,7 @@
     "score": 82,
     "discovered": "2026-12-16",
     "dataQuality": "scheduled",
-    "linkStatus": "uncertain",
+    "linkStatus": "reachable",
     "directEventLink": false,
     "linkCheckedOn": "2026-12-16",
     "eventVerified": false
@@ -260,7 +260,7 @@
     "score": 82,
     "discovered": "2026-12-16",
     "dataQuality": "scheduled",
-    "linkStatus": "uncertain",
+    "linkStatus": "reachable",
     "directEventLink": false,
     "linkCheckedOn": "2026-12-16",
     "eventVerified": false
@@ -279,7 +279,7 @@
     "score": 82,
     "discovered": "2026-12-16",
     "dataQuality": "scheduled",
-    "linkStatus": "uncertain",
+    "linkStatus": "reachable",
     "directEventLink": false,
     "linkCheckedOn": "2026-12-16",
     "eventVerified": false
@@ -298,7 +298,7 @@
     "score": 82,
     "discovered": "2026-12-16",
     "dataQuality": "scheduled",
-    "linkStatus": "uncertain",
+    "linkStatus": "reachable",
     "directEventLink": false,
     "linkCheckedOn": "2026-12-16",
     "eventVerified": false
@@ -317,7 +317,7 @@
     "score": 82,
     "discovered": "2026-12-16",
     "dataQuality": "scheduled",
-    "linkStatus": "uncertain",
+    "linkStatus": "reachable",
     "directEventLink": false,
     "linkCheckedOn": "2026-12-16",
     "eventVerified": false
@@ -336,7 +336,7 @@
     "score": 82,
     "discovered": "2026-12-16",
     "dataQuality": "scheduled",
-    "linkStatus": "uncertain",
+    "linkStatus": "reachable",
     "directEventLink": false,
     "linkCheckedOn": "2026-12-16",
     "eventVerified": false
@@ -355,7 +355,7 @@
     "score": 82,
     "discovered": "2026-12-16",
     "dataQuality": "scheduled",
-    "linkStatus": "uncertain",
+    "linkStatus": "reachable",
     "directEventLink": false,
     "linkCheckedOn": "2026-12-16",
     "eventVerified": false
@@ -374,7 +374,7 @@
     "score": 82,
     "discovered": "2026-12-16",
     "dataQuality": "scheduled",
-    "linkStatus": "uncertain",
+    "linkStatus": "reachable",
     "directEventLink": false,
     "linkCheckedOn": "2026-12-16",
     "eventVerified": false
@@ -393,7 +393,7 @@
     "score": 82,
     "discovered": "2026-12-16",
     "dataQuality": "scheduled",
-    "linkStatus": "uncertain",
+    "linkStatus": "reachable",
     "directEventLink": false,
     "linkCheckedOn": "2026-12-16",
     "eventVerified": false
@@ -412,7 +412,7 @@
     "score": 82,
     "discovered": "2026-12-16",
     "dataQuality": "scheduled",
-    "linkStatus": "uncertain",
+    "linkStatus": "reachable",
     "directEventLink": false,
     "linkCheckedOn": "2026-12-16",
     "eventVerified": false
@@ -431,7 +431,7 @@
     "score": 82,
     "discovered": "2026-12-16",
     "dataQuality": "scheduled",
-    "linkStatus": "uncertain",
+    "linkStatus": "reachable",
     "directEventLink": false,
     "linkCheckedOn": "2026-12-16",
     "eventVerified": false
@@ -450,7 +450,7 @@
     "score": 82,
     "discovered": "2026-12-16",
     "dataQuality": "scheduled",
-    "linkStatus": "uncertain",
+    "linkStatus": "reachable",
     "directEventLink": false,
     "linkCheckedOn": "2026-12-16",
     "eventVerified": false
@@ -469,7 +469,7 @@
     "score": 82,
     "discovered": "2026-12-16",
     "dataQuality": "scheduled",
-    "linkStatus": "uncertain",
+    "linkStatus": "reachable",
     "directEventLink": false,
     "linkCheckedOn": "2026-12-16",
     "eventVerified": false
@@ -488,7 +488,7 @@
     "score": 82,
     "discovered": "2026-12-16",
     "dataQuality": "scheduled",
-    "linkStatus": "uncertain",
+    "linkStatus": "reachable",
     "directEventLink": false,
     "linkCheckedOn": "2026-12-16",
     "eventVerified": false
@@ -507,7 +507,7 @@
     "score": 82,
     "discovered": "2026-12-16",
     "dataQuality": "scheduled",
-    "linkStatus": "uncertain",
+    "linkStatus": "reachable",
     "directEventLink": false,
     "linkCheckedOn": "2026-12-16",
     "eventVerified": false
@@ -526,7 +526,7 @@
     "score": 82,
     "discovered": "2026-12-16",
     "dataQuality": "scheduled",
-    "linkStatus": "uncertain",
+    "linkStatus": "reachable",
     "directEventLink": false,
     "linkCheckedOn": "2026-12-16",
     "eventVerified": false
@@ -545,7 +545,7 @@
     "score": 82,
     "discovered": "2026-11-09",
     "dataQuality": "scheduled",
-    "linkStatus": "uncertain",
+    "linkStatus": "reachable",
     "directEventLink": false,
     "linkCheckedOn": "2026-12-16",
     "eventVerified": false
@@ -564,7 +564,7 @@
     "score": 82,
     "discovered": "2026-12-16",
     "dataQuality": "scheduled",
-    "linkStatus": "uncertain",
+    "linkStatus": "reachable",
     "directEventLink": false,
     "linkCheckedOn": "2026-12-16",
     "eventVerified": false
@@ -583,7 +583,7 @@
     "score": 82,
     "discovered": "2026-12-16",
     "dataQuality": "scheduled",
-    "linkStatus": "uncertain",
+    "linkStatus": "reachable",
     "directEventLink": false,
     "linkCheckedOn": "2026-12-16",
     "eventVerified": false
@@ -602,7 +602,7 @@
     "score": 82,
     "discovered": "2026-12-16",
     "dataQuality": "scheduled",
-    "linkStatus": "uncertain",
+    "linkStatus": "reachable",
     "directEventLink": false,
     "linkCheckedOn": "2026-12-16",
     "eventVerified": false
@@ -621,7 +621,7 @@
     "score": 82,
     "discovered": "2026-12-16",
     "dataQuality": "scheduled",
-    "linkStatus": "uncertain",
+    "linkStatus": "reachable",
     "directEventLink": false,
     "linkCheckedOn": "2026-12-16",
     "eventVerified": false
@@ -640,7 +640,7 @@
     "score": 82,
     "discovered": "2026-12-16",
     "dataQuality": "scheduled",
-    "linkStatus": "uncertain",
+    "linkStatus": "reachable",
     "directEventLink": false,
     "linkCheckedOn": "2026-12-16",
     "eventVerified": false
