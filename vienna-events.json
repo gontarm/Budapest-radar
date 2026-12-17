@@ -72,6 +72,24 @@
     "eventVerified": false
   },
   {
+    "id": "vienna-news-acbfef8646f8448c",
+    "title": "MAK eröffnet Ausstellung über die Wiener Wohnkultur der Zwischenkriegszeit",
+    "kind": "design",
+    "where": "Wien · helyszín ellenőrizendő",
+    "date": "",
+    "dateLabel": "Friss hírtalálat · időpont a forrásban",
+    "desc": "Bécsi programhír, nem ellenőrzött esemény. A dátum, a helyszín és a jegyadatok a forrásnál ellenőrizendők.",
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOWkpQeGcyeTJZQlluZVpmMjFHaVZRVVZFQ3E5VzNXX1pJbzdhU2t0N3dzUTdkRWdmcXgxYWZGTVRXbXRDVWZxVVI5a3NuejJJVktxZm91ZDhUdGNVeDRPZU9XU25nRUdVSGVIa2N4ZnRyS09jQm1nNVhlQVFoMGRlbUw3NzYwUHJnSWRKdmdjOUFrYUxKdHdHYWhTZHdvREhQUTJtRjA3UmE?oc=5",
+    "score": 60,
+    "discovered": "2026-12-17",
+    "source": "Google News RSS · ellenőrizetlen hírtalálat",
+    "dataQuality": "news",
+    "linkStatus": "news_link",
+    "directEventLink": false,
+    "linkCheckedOn": null,
+    "eventVerified": false
+  },
+  {
     "id": "radar-topic-vienna-08d32cb1ef18719c7c",
     "title": "Wien Museum: Eine Ausstellung, die auch der Stadt Wien den Spiegel vorhält",
     "kind": "élmény",
