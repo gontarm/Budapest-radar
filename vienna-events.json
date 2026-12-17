@@ -72,6 +72,27 @@
     "eventVerified": false
   },
   {
+    "id": "radar-topic-vienna-08d32cb1ef18719c7c",
+    "title": "Wien Museum: Eine Ausstellung, die auch der Stadt Wien den Spiegel vorhält",
+    "kind": "élmény",
+    "interestTopics": [
+      "tortenelem"
+    ],
+    "where": "Wien · helyszín ellenőrizendő",
+    "date": "",
+    "dateLabel": "Témafigyelő hírtalálat · időpont a forrásban",
+    "desc": "Témához kapcsolódó hírtalálat, nem ellenőrzött esemény. Nyisd meg a forrást és ellenőrizd a helyszínt, az időpontot és a részvételt.",
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOZ25KaFgySzB4LUNhekdXTUVnTUlOLVBCa2FRMXpWbi1fc2FYSi11TmprV0Qyc01KUWkzNzVpLUY0Mi0yS3lKZVJObUVzSzUwbVpwWlVXTTI1ekNscG5CVVM3NlI3QlQtT3RrWHA3RzdIQjl1UWo0WTdzdEF3TzEtUjRTaGdGVGJzYlJLVzdGa051enFWaGF0U2dRdGRkb3Nk?oc=5",
+    "score": 63,
+    "discovered": "2026-12-17",
+    "source": "Tematikus Google News RSS · nem ellenőrzött programjelölt",
+    "dataQuality": "news",
+    "linkStatus": "news_link",
+    "directEventLink": false,
+    "linkCheckedOn": null,
+    "eventVerified": false
+  },
+  {
     "id": "radar-topic-vienna-b83cc15ca7b543ce43",
     "title": "29 Bewerbungen für die wirtschaftliche Geschäftsführung des KHM",
     "kind": "élmény",
@@ -148,27 +169,6 @@
     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPNHJic0doU1NuUEFscXNyb1MyMW50WXVQb1FxYzdxQnhsVThZOWJqNlV6VHk5ZmkzMDhZVGRLZ2N5eGpSVDB5ZUt1dDFqOER4ck1Pc2plZHUwN3pPTGkzN1lkdEVLY0NxbjN6TENxNC1tSXBpNm9WR1BtVWtzTUVxRk9nTUI4a2ZDelhQSg?oc=5",
     "score": 63,
     "discovered": "2026-12-15",
-    "source": "Tematikus Google News RSS · nem ellenőrzött programjelölt",
-    "dataQuality": "news",
-    "linkStatus": "news_link",
-    "directEventLink": false,
-    "linkCheckedOn": null,
-    "eventVerified": false
-  },
-  {
-    "id": "radar-topic-vienna-08d32cb1ef18719c7c",
-    "title": "Wien Museum: Eine Ausstellung, die auch der Stadt Wien den Spiegel vorhält",
-    "kind": "élmény",
-    "interestTopics": [
-      "tortenelem"
-    ],
-    "where": "Wien · helyszín ellenőrizendő",
-    "date": "",
-    "dateLabel": "Témafigyelő hírtalálat · időpont a forrásban",
-    "desc": "Témához kapcsolódó hírtalálat, nem ellenőrzött esemény. Nyisd meg a forrást és ellenőrizd a helyszínt, az időpontot és a részvételt.",
-    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOZ25KaFgySzB4LUNhekdXTUVnTUlOLVBCa2FRMXpWbi1fc2FYSi11TmprV0Qyc01KUWkzNzVpLUY0Mi0yS3lKZVJObUVzSzUwbVpwWlVXTTI1ekNscG5CVVM3NlI3QlQtT3RrWHA3RzdIQjl1UWo0WTdzdEF3TzEtUjRTaGdGVGJzYlJLVzdGa051enFWaGF0U2dRdGRkb3Nk?oc=5",
-    "score": 63,
-    "discovered": "2026-12-14",
     "source": "Tematikus Google News RSS · nem ellenőrzött programjelölt",
     "dataQuality": "news",
     "linkStatus": "news_link",
