@@ -18,6 +18,15 @@
     "note": "Nem ellenőrzött hírtalálat. A hely neve, pontos címe és működése még igazolandó."
   },
   {
+    "id": "food-lead-6028f4095d1f60960d",
+    "city": "vienna",
+    "headline": "Neues Restaurant - Legendärer Pizza-Bäcker steht wieder hinterm Ofen - Kronen Zeitung",
+    "articleUrl": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBVYzhXT280SExzTlhEZjI5eW9JTDhjRWs5LWw3bFh4Tm1sQXhtNG8xeV9UTDh6ZElRQUtBSzZSb0Vtdw?oc=5",
+    "published": "2026-12-16",
+    "status": "candidate",
+    "note": "Nem ellenőrzött hírtalálat. A hely neve, pontos címe és működése még igazolandó."
+  },
+  {
     "id": "food-lead-27e71b2bcea6750c19",
     "city": "budapest",
     "headline": "Hazáik esküdt ellenségek, ők mégis egymásba szerettek: egy pakisztáni–indiai pár Budapesten nyitott éttermet - We Love Budapest",
@@ -58,6 +67,15 @@
     "city": "vienna",
     "headline": "Wiederöffnung im Café Central: Wer Peter Altenberg ablöst - Falstaff",
     "articleUrl": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNaXdoUDRJTGY4Vm1yLWhOcXVzUTNKX01TeVlTT1BjaG9fVDJIZDUtTTRpSHY1VV9zVXBrcThoUnd4cnlGY0x1RHdzd21ydGVBb3lEMmhkX25hUXBxWkt6ZFJ5OC1NanlZYk1kcHFiTm1CTDVQa3JMV1JOdjN3R0NkajJGUHlKaUtIdzZicGw1MWc?oc=5",
+    "published": "2026-12-14",
+    "status": "candidate",
+    "note": "Nem ellenőrzött hírtalálat. A hely neve, pontos címe és működése még igazolandó."
+  },
+  {
+    "id": "food-lead-e3d1e4579dc9f7be37",
+    "city": "vienna",
+    "headline": "Wiener Gastronomie über die Feiertage: Rund zwei Drittel der Lokale halten geöffnet - Aviation.Direct",
+    "articleUrl": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOSjdyRmg4bl9wUld4Nmhfa05lam45T1I3TmZtUUU2TGVtY2lyRFNaNFBwTmk4ZmdsRWFkM2pHOUxYR3VQeEdHb3Qxc2s1TTdhYS11Z3FRQUUzMlNpNmpMbUc2TEFweExpai1lcXF5SzBkc3gzaVlZS2VLZDZlNWxtVEFtVUFralhjRUhWV0Rnb2JBSF9GYnVWenF1SFdFVkptbDdTZUdXVms0ZnNt?oc=5",
     "published": "2026-12-14",
     "status": "candidate",
     "note": "Nem ellenőrzött hírtalálat. A hely neve, pontos címe és működése még igazolandó."
@@ -653,51 +671,6 @@
     "headline": "\"Malia\": Neuer Italiener im ehemaligen Café Central in Simmering eröffnet - MeinBezirk.at",
     "articleUrl": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNWmNsdXBoZVdJV3FlQmV0bWVSdzA4cWdOVFlfd3dUNkw5eU1EMDJqMXRQSG9mc3ZVcXpnU1JTRDZEc2o5UmIwUk5QYU80UWplTUNHWWd0V29JcldTbmFSZTl3dzA4bFNLSVI2cEJ6cHBDb0NGSnpUdExPNk9odnZ1Nmk3R2xjVjUtR3d4UkgtRlpwQXdrYUdkNnlEanZWS19wSE5yRWVnZ3B5a3VBVHAwalpQMFVNYnRiNWJDYzR1SQ?oc=5",
     "published": "2026-11-26",
-    "status": "candidate",
-    "note": "Nem ellenőrzött hírtalálat. A hely neve, pontos címe és működése még igazolandó."
-  },
-  {
-    "id": "food-lead-33b6f6ab21f5432f7f",
-    "city": "budapest",
-    "headline": "Szilveszter 2026: tíz hazai étterem ünnepi kínálata - Dining Guide",
-    "articleUrl": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBLOXpwQldBbWRoRlA2VXVtSE9ERmF5d19XMzloaHRvRnJwNDczcklnNmV2SUR0Z0U0X3RJWHQ3WXptUHB6WGstbHVxMTRDR1I0UWRzS2hQN1ZWMmM3ME02RW9XWlpUQTVmbXpHTGEwa0ZLUU1yR2FOeUVvenBDanc?oc=5",
-    "published": "2026-11-25",
-    "status": "candidate",
-    "note": "Nem ellenőrzött hírtalálat. A hely neve, pontos címe és működése még igazolandó."
-  },
-  {
-    "id": "food-lead-728efa33527d3f1b99",
-    "city": "vienna",
-    "headline": "Ehemaliges Team des Café Engländer eröffnet neues Lokal - Falstaff",
-    "articleUrl": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQSVNrMFJsdDROQ01HeENHQy0zOTVxR1FUY2ZOc3pXUng4VWl4OEp3eWx5SjRIQnVrQWhlVnFZZkd5UmtLSTlNWlA5TXEtNkZfQzNvcnJ3dWV2SHRGT1FPa09fTFZJUmxLWDNWYzdiMXllenhYMkFQczRYVGVrTDdzdHl0RGZfT3g1dVdMOFpON05vWTMx?oc=5",
-    "published": "2026-11-25",
-    "status": "candidate",
-    "note": "Nem ellenőrzött hírtalálat. A hely neve, pontos címe és működése még igazolandó."
-  },
-  {
-    "id": "food-lead-09145e92eadd2915c0",
-    "city": "vienna",
-    "headline": "Silvesterparty in der Selleny’s Bar - Gastro.News",
-    "articleUrl": "https://news.google.com/rss/articles/CBMibEFVX3lxTE02YzNGSUg1LW12QlJ3OGN2dVJ2eXEyX21jTjhIQzVLcVJsSWk1WEV3TkcyOFdHWEJYTUtKQW5CUlhYbUJiRHlGbm9fbmhtN1NBRk1lb1luQ2ZkbDVOYjNEdXZjQ2VXX1plNExKaw?oc=5",
-    "published": "2026-11-25",
-    "status": "candidate",
-    "note": "Nem ellenőrzött hírtalálat. A hely neve, pontos címe és működése még igazolandó."
-  },
-  {
-    "id": "food-lead-8c9a8ef45c3ed8edb7",
-    "city": "vienna",
-    "headline": "Das Resort Anantara Chongqing Beibei eröffnet 2028 in China neu: 96 Suiten und Villen an heißen Quellen - La Revue des Hôtels",
-    "articleUrl": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQeEVnNW5iSEtNZzN3bUZKNWFzOVNTRnVucUtMX3M0ZlY5UExZdGtLMDFwbmxVTE5ZbjB3dDA4Y2lqNDhKRVdSRXFjWEJBM1hmSTBKdUV5ejVpekxSVVlnQjk1ZWgyOG55MURhOGF6OGE4Sl82R2ppSHpQd2N2d2NtRlhCMzJXOG92OHRjM0MzbTk3YW5YMTRj?oc=5",
-    "published": "2026-11-25",
-    "status": "candidate",
-    "note": "Nem ellenőrzött hírtalálat. A hely neve, pontos címe és működése még igazolandó."
-  },
-  {
-    "id": "food-lead-d24e8ae7d4dcde087e",
-    "city": "vienna",
-    "headline": "Neues Restaurant in Bern: Im «Si | Ne» gibt es nicht nur auf dem Teller viel Liebe - Falstaff",
-    "articleUrl": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNc2JLdl9wZm9iQ2NMU05oS2xVR0tOam4tRU9yd0MtblBobnNaSjR2VWJqZTN0R25jSER6c3laYWFLLUFuVGdZdllqM2JhYnlNbnQ5eGt3b0t6TXZoOWhXaEh5ejlWajFfdVNWMUJ6NmVRVllYWU9HYUNJWG9xX05UeHpza3NITC15V1pmQWxLZUVLTUtLM191MW5qeE1mS0lDaTFJY3pHVlpfcC0zVmx3?oc=5",
-    "published": "2026-11-25",
     "status": "candidate",
     "note": "Nem ellenőrzött hírtalálat. A hely neve, pontos címe és működése még igazolandó."
   }
