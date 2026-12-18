@@ -18,6 +18,15 @@
     "note": "Nem ellenőrzött hírtalálat. A hely neve, pontos címe és működése még igazolandó."
   },
   {
+    "id": "food-lead-7c91fba79f4db36b82",
+    "city": "vienna",
+    "headline": "Diese Weinbars haben 2026 in Österreich neu eröffnet - Falstaff",
+    "articleUrl": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQSGJiLVdqajJHck5VRnlkbG16OEZuTzBEd1BVM1BoNjFEalFkaEI3aVBVNGZHSkd4VjZyWGVaUXN5dk1yQ3lhbjFkazJhM1ZxM2JVbm9URXB3TnBjN2dXNkp1QnYybXhUbmQyeWlqM3JpWWRuN2lwZFhOWjBZMV9XOGc0VC1fVnNxbHpUT083Qkc?oc=5",
+    "published": "2026-12-18",
+    "status": "candidate",
+    "note": "Nem ellenőrzött hírtalálat. A hely neve, pontos címe és működése még igazolandó."
+  },
+  {
     "id": "food-lead-ab638ddc4fa2dafb17",
     "city": "budapest",
     "headline": "Brunchételek legjavával, ikonikus helyszínen nyitott meg Budapest legújabb reggelizőhelye - FUNZINE",
@@ -49,6 +58,15 @@
     "city": "vienna",
     "headline": "Sumosan eröffnet ersten Standort in Österreich - ImmoFokus",
     "articleUrl": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1QS0xRbS1Ta2hqQ2V3RmZLQzhJekdESHdaYW9yYUc1ZWFhNHAwMFJUVGpGd0J0RTUwenlxMzE1VS12OV96ejRPaXZ3MFplVXZTYnN3RGVOVTIyd0wxbTBHZzNNZXlwOVJTLUYtOTBJZlVaR2JyUEFmaU45RQ?oc=5",
+    "published": "2026-12-17",
+    "status": "candidate",
+    "note": "Nem ellenőrzött hírtalálat. A hely neve, pontos címe és működése még igazolandó."
+  },
+  {
+    "id": "food-lead-2f01af3e6a3fb90c85",
+    "city": "vienna",
+    "headline": "«Bakery Bakery» eröffnet grösste Filiale der Schweiz in St. Gallen - Falstaff",
+    "articleUrl": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQNHg2OUtORHFUeERjMUhPTG9TcXNkOGlDTEx2WTlsUHJEanB3N2dUdkZzTW1XRVlRYVZIaXpkdU9vSWtlRWhiQUxhVlpTTlZnLTJDalhkQy1HZTcwR25LbnVFUTRQYkJkTUZySjI2dWtSZDNOUTVLUlNPREpKeDFkMG1xYVA1SlgtUjBqR0JUY2RkY1JQTm9CLUZ3U3VjVzg?oc=5",
     "published": "2026-12-17",
     "status": "candidate",
     "note": "Nem ellenőrzött hírtalálat. A hely neve, pontos címe és működése még igazolandó."
@@ -365,6 +383,24 @@
     "headline": "Roter Teppich und Sekt: So feiert McDonald’s die Eröffnung in Stettbach - ZO-Online",
     "articleUrl": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOX2ZsVGZkWkdOT25TMHhHb3Z5TjR1dVdWSWRxaDQyc3V4dGY0NWJrRGZFWEx2QU56NWcyckVCSE04VFRmMWk5N3VLZ3dZd1dCeDV1S3c1VE9RSzIwXzVqeVVycThCRmJIdXBhM2YwamZhOXhTYTJSeUExYXlKZUpEdUpiYzZvTFhVMWdpRHpDLVVVNlRucVo0S0NvT18zN2FYMUpadG5aMy14S1c1T2tYdV9iMXZONV9D?oc=5",
     "published": "2026-12-09",
+    "status": "candidate",
+    "note": "Nem ellenőrzött hírtalálat. A hely neve, pontos címe és működése még igazolandó."
+  },
+  {
+    "id": "food-lead-fdf18d25f4aad632c1",
+    "city": "vienna",
+    "headline": "Top 5: Die besten Lokale für Avocadobrot in Wien! - Gastro.News",
+    "articleUrl": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9hSUxfRWpvYmFZaXdJekxPai1TTjQtNFJHckNVOWptcktPVlM3T1pTS21qRndVeGZMbWZoeWZJemNVV1ZqRUg1TnJSdlZBNE0?oc=5",
+    "published": "2026-12-09",
+    "status": "candidate",
+    "note": "Nem ellenőrzött hírtalálat. A hely neve, pontos címe és működése még igazolandó."
+  },
+  {
+    "id": "food-lead-d95fe715e1b8a746b4",
+    "city": "vienna",
+    "headline": "Top 3: Die besten russischen Restaurants in Wien! - Gastro.News",
+    "articleUrl": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9mczVXRkxPT2c3MTVvdk1WclBmUkVkbUxpbXllTjdvYV91TnByTldPN2NhanA4dWpuQkJIMHRQcUpuRkNqdnZESEVVWQ?oc=5",
+    "published": "2026-12-08",
     "status": "candidate",
     "note": "Nem ellenőrzött hírtalálat. A hely neve, pontos címe és működése még igazolandó."
   },

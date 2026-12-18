@@ -2341,5 +2341,43 @@
     "directEventLink": false,
     "linkCheckedOn": null,
     "eventVerified": false
+  },
+  {
+    "id": "concert-5f9fa3af4a3b908d",
+    "title": "Pillanatok alatt telt ház: második koncertet is ad Morad Budapesten, már kaphatók a jegyek – ennyibe kerülnek",
+    "kind": "koncert",
+    "where": "Budapest és környéke · ellenőrizendő",
+    "date": "",
+    "dateLabel": "Koncerthír · időpont a forrásban",
+    "desc": "Új koncert- vagy jegyhír. A pontos dátumot, helyszínt és jegyértékesítést a szervezőnél ellenőrizd. Ez nem igazolt jegykészlet.",
+    "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOdzdjQlVaUXRUUjBTdGM5UFBOZkhVS0VwTnV3ZEJBcE04OU1KdWxTMjRrS0x3LXpGVExoOXJuSllpLUFvM05zU0JXZW1WQ3prZF95R2k4bkhBRHh5bmpMY2UzN0oxREtNeDRSdm1JNTQxd3hpYWFFZ2VPSEI4cUNzOEtJMnE4dG5HR1pfVzdKWk9XTHRvUi12VG9teXZVVUxLZHVKSHRPNEZwWG5qaFRDUFM0aGNrR19aLWo0N2QyUU1CaHFQY2dKWmNVVGVMaG9DZ1VzbTN2bEtuUGxi?oc=5",
+    "score": 75,
+    "discovered": "2026-12-18",
+    "ticketStatus": "unknown",
+    "source": "Google News RSS · ellenőrizetlen hírtalálat",
+    "dataQuality": "news",
+    "linkStatus": "news_link",
+    "directEventLink": false,
+    "linkCheckedOn": null,
+    "eventVerified": false
+  },
+  {
+    "id": "concert-5a78fdea93f4d353",
+    "title": "Telefonmentes lesz Blahalouisiana és Áron András koncertje januárban",
+    "kind": "koncert",
+    "where": "Budapest és környéke · ellenőrizendő",
+    "date": "",
+    "dateLabel": "Koncerthír · időpont a forrásban",
+    "desc": "Új koncert- vagy jegyhír. A pontos dátumot, helyszínt és jegyértékesítést a szervezőnél ellenőrizd. Ez nem igazolt jegykészlet.",
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOOGtXeFpfSTc0eG9OY3FGWHU1SnFsZDhDdjlfN3RzbnVXaHRhaDVJeEFpeUFlZzcwbHA3a2lrREZyNF8wQkZWMENxRkFkZEZ1WXZkaFhQMHg5S296dk91eVlpemZsQ0pHcDdtT2cyeGpaSWtTb0hMSEdBMHdlSTlSWV9oekVBVmgwWHJVc1BYOFJQMjc5SmtETzdhb1hhRmdTSy11emZNcDRxNlozRWc?oc=5",
+    "score": 75,
+    "discovered": "2026-12-18",
+    "ticketStatus": "unknown",
+    "source": "Google News RSS · ellenőrizetlen hírtalálat",
+    "dataQuality": "news",
+    "linkStatus": "news_link",
+    "directEventLink": false,
+    "linkCheckedOn": null,
+    "eventVerified": false
   }
 ]
