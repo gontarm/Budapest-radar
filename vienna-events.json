@@ -216,6 +216,27 @@
     "eventVerified": false
   },
   {
+    "id": "radar-topic-vienna-50399036aac12c16ff",
+    "title": "Ausstellungen in Wien: 20 Tipps für den Winter 2026/2027",
+    "kind": "élmény",
+    "interestTopics": [
+      "tortenelem"
+    ],
+    "where": "Wien · helyszín ellenőrizendő",
+    "date": "",
+    "dateLabel": "Témafigyelő hírtalálat · időpont a forrásban",
+    "desc": "Témához kapcsolódó hírtalálat, nem ellenőrzött esemény. Nyisd meg a forrást és ellenőrizd a helyszínt, az időpontot és a részvételt.",
+    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNWl9PeDRMLWtWcHpYQjlldHFpcVVtTElJbks0a0c4YmVnMXVnUm1iY1BlWkdWeUVGWnA0MXNIT2J1eHpKN3hkQWZvRzY4cVU2elhzR2U1SWhDeVhveWVfa1A1dF9iOVBpS25EOTRTQ1dQVXQwT3hKRVYtOElfSXNaRkYwZENUb054N3c?oc=5",
+    "score": 63,
+    "discovered": "2026-12-19",
+    "source": "Tematikus Google News RSS · nem ellenőrzött programjelölt",
+    "dataQuality": "news",
+    "linkStatus": "news_link",
+    "directEventLink": false,
+    "linkCheckedOn": null,
+    "eventVerified": false
+  },
+  {
     "id": "radar-topic-vienna-647c77b238d8b6f41d",
     "title": "Neue Ausstellung „Fokus! Jetzt! Maria Austria – Fotografin im Exil“",
     "kind": "élmény",
