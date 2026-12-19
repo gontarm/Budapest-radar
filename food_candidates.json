@@ -441,6 +441,15 @@
     "note": "Nem ellenőrzött hírtalálat. A hely neve, pontos címe és működése még igazolandó."
   },
   {
+    "id": "food-lead-44c68793b40f7e4946",
+    "city": "vienna",
+    "headline": "Die 5 besten Bierbars in Wien - Gastro.News",
+    "articleUrl": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE15NUZyNVNvSmkzMTNsU2lWM3NkV19zdGlYY3NIckdMQ1ZIcFh2QUQydWVBd1QwaHZodmhMaVpGTUxGeDBiNm03RGw4bmRfZlhSei15T3JTTklUODNXRElR?oc=5",
+    "published": "2026-12-07",
+    "status": "candidate",
+    "note": "Nem ellenőrzött hírtalálat. A hely neve, pontos címe és működése még igazolandó."
+  },
+  {
     "id": "food-lead-bbbfd97cc7187da5c8",
     "city": "vienna",
     "headline": "500 Stück verteilt – Neue Eröffnung in der City – hier gibt's Bowls um 1 - Heute",
@@ -725,69 +734,6 @@
     "headline": "Die 5 besten Restaurants für ein romantisches Candle Light-Dinner - Gastro.News",
     "articleUrl": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQV0RZWm5FZEk3dmRCWnV3TjI4c1JhVVRTMDNvSkxGM1R0bloxRDhLdG8wZl95WkpJcjVhem45aG5USU5kcjBmanNMcl9ZNURuRGd4QWxIUFZsZUJVVlBDR1FESnlQd002bDRjZ2dwM2ZBSllrcElmYXlYV255NlZzcnFwaE85eF9EZFd5ZkQzVk8?oc=5",
     "published": "2026-11-28",
-    "status": "candidate",
-    "note": "Nem ellenőrzött hírtalálat. A hely neve, pontos címe és működése még igazolandó."
-  },
-  {
-    "id": "food-lead-72c02edc779c6cad86",
-    "city": "budapest",
-    "headline": "József Attila kedvencével és diákkedvezményekkel nyitott újra a 150 éves Múzeum Kávéház - FUNZINE",
-    "articleUrl": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQc2NwcXVZcGtDRFlzSFlHN2RRYnFzYm1iNHcyTTdnQUxPZHdTdUxoZVI3M2JHd2h3VHpuSmxGZzZWd0J5YmxydHptdzNHdXdlcU9IY3cwVUt5cmIzNXZQTnpCRzRkRmk3TnM3dkhRcFh5V0hUM3A4eFJlV2U1N2JJT3ljQU9FUDQ2RnItbHdITno0ZklhSmpLczNBM1RhcnBRaGY4UjJSWGkwMUNUcVJ2cUxIaDF3TkNEVFktTlc5clJOMUxF?oc=5",
-    "published": "2026-11-27",
-    "status": "candidate",
-    "note": "Nem ellenőrzött hírtalálat. A hely neve, pontos címe és működése még igazolandó."
-  },
-  {
-    "id": "food-lead-44d8e9c745ac5f7ef9",
-    "city": "budapest",
-    "headline": "Budán is felkötötték a kötényt – Új ebédmenüs helyet nyitott a népszerű pesti étkezde - We Love Budapest",
-    "articleUrl": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQY1AwcnZPcmd5ZlRpQ1Z2NHpERWpRS2dMNVpvQVZPZ2VBeW9PelJsS0FkU2JhcmdPakloSFpFTnpOYXkzdTY1dFJDNEdOTGNnSFdWS09aX2JHajBzRlRhNHdHaGdhcmQ4WFR1a3l5WnpPc2x3UEsxZW1Fd1RLZXB6S3M4R0owb0NzYnFsdDlYd1ZFZw?oc=5",
-    "published": "2026-11-27",
-    "status": "candidate",
-    "note": "Nem ellenőrzött hírtalálat. A hely neve, pontos címe és működése még igazolandó."
-  },
-  {
-    "id": "food-lead-76245dc290d935733c",
-    "city": "budapest",
-    "headline": "Pingpong, holland minipalacsinta és baráti árak: új sportbár nyílt a Ferenc téren - We Love Budapest",
-    "articleUrl": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPS0NZSnE1RzQ1d3RmNHlvRmdTUEFaX3QtU3ZoQ1BoSXJNUzMzS1F3RjhWemc2OTJaaHhfcmhyWV9LSTl2enNkc2MxTV9fTl94MTN5d0hoY3B6ZVBJOVVSRlVDWk1BZ1dxcWhjQnM5ZkdaT01MbHpfRVpRd2g5cFRjYXFmRVZxZWxidXlN?oc=5",
-    "published": "2026-11-27",
-    "status": "candidate",
-    "note": "Nem ellenőrzött hírtalálat. A hely neve, pontos címe és működése még igazolandó."
-  },
-  {
-    "id": "food-lead-5c2bf3317a6652a7b6",
-    "city": "vienna",
-    "headline": "Baguettes um 1 Euro: Neue Kette eröffnet im Auhof Center - 5 Minuten",
-    "articleUrl": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQTl9uTDlCMVBOWVN1N3A4aVlQMW9ua0JFbmtTQ3pHM05iZGNsLVNYTzJrYVhwNUpKa0VNdVgzNjJ2SEpvWnVoekFnNWl3OTlXcEIyTEtQUnA5OFYwQzJyRWpMYU9tZlJKYXYtWWN0aW4xRTVFaU5sYmlsZ2gxTEE4MWFwZkxPd2NaQjBoLURSa243OTIxN2pORVRmb1Y?oc=5",
-    "published": "2026-11-27",
-    "status": "candidate",
-    "note": "Nem ellenőrzött hírtalálat. A hely neve, pontos címe és működése még igazolandó."
-  },
-  {
-    "id": "food-lead-af1758b1388a3e6189",
-    "city": "vienna",
-    "headline": "Louis eröffnet neue Filialen in Deutschland und Österreich - Motorrad & Reisen",
-    "articleUrl": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPaDhZWWR3ZHNCNkRXeXZ2bURFYlJRc1NIYldWWWVuTnA3MWlUY3QxaVFKdEk5NUxQeDRnVm5wdnpHNExrNHZnOEdMc19SOFFmLWNrRk1MZFpiZU4wdkpsb2xXTlF0QzdqWUNmdmtUQXZfTFR2WjB2d2lxR0RVZzlOai1XZldjdm5XOFV5all2RFZlVVhqVURkTHhR?oc=5",
-    "published": "2026-11-27",
-    "status": "candidate",
-    "note": "Nem ellenőrzött hírtalálat. A hely neve, pontos címe és működése még igazolandó."
-  },
-  {
-    "id": "food-lead-858eb00f577fdbfe7b",
-    "city": "vienna",
-    "headline": "Das Hotel Fairmont New Orleans eröffnet am 2. November mit 250 Zimmern - La Revue des Hôtels",
-    "articleUrl": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQV3h4UFF1SmtKYTNteU5NRkVmUTdVSlNFdldDT0FVQWM3cjN5d1NuMlljRjlFZ1U4YmxETDI2N204ck81WmU0WEhFdm5kV1dnT0phMHBHdXdONzVrX3h6a2tDMFdUY2lTVXNvRFJNY1lFUENxdmxldkt2M3Vvd0M0R0E3RURCNWRKS1E?oc=5",
-    "published": "2026-11-27",
-    "status": "candidate",
-    "note": "Nem ellenőrzött hírtalálat. A hely neve, pontos címe és működése még igazolandó."
-  },
-  {
-    "id": "food-lead-8b390326b74ed4a17c",
-    "city": "vienna",
-    "headline": "Wiener K-Pop-Store kommt auch nach Graz: NiaoKo eröffnet in der Innenstadt - Der Grazer",
-    "articleUrl": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOTmZZaHJBV0l0SC1YanEzMm1uZkpJeGkwckphaGQ4b293d0RhakF1bk5DUmwyYXVMXzljaTc3MWo4SkQ4V3AwLW5sT2NGTHhiUnZhbDVFZ3BzdHJfc3ZoQTVFaDFraHQzZTFXdzlXNWRyNjZ3eldVOF9wWGpQejJ6SzlDV09UM3NMRklrSmw0RQ?oc=5",
-    "published": "2026-11-27",
     "status": "candidate",
     "note": "Nem ellenőrzött hírtalálat. A hely neve, pontos címe és működése még igazolandó."
   }
