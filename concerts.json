@@ -2360,5 +2360,24 @@
     "directEventLink": false,
     "linkCheckedOn": null,
     "eventVerified": false
+  },
+  {
+    "id": "concert-a62093f17ffe66d5",
+    "title": "Országos hétvégi programajánló december 19–20-ra: Karácsonyi fényvarázs, ünnepi koncertek és felejthetetlen családi élmények",
+    "kind": "koncert",
+    "where": "Budapest és környéke · ellenőrizendő",
+    "date": "",
+    "dateLabel": "Koncerthír · időpont a forrásban",
+    "desc": "Új koncert- vagy jegyhír. A pontos dátumot, helyszínt és jegyértékesítést a szervezőnél ellenőrizd. Ez nem igazolt jegykészlet.",
+    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQZ0dpNzk4ZWdfNUcyX05pTlNIVlZPQVBJbGZvZXlrNFk5dnpyTW9EdXhxMWZwY0RqRDlzUENSMVlnbFBSUUhsYklTR2NDUkhvdG1YUS0yTFRxS1VkTXJlS2N6Y3FYc3NkSEN2Z056cUFTbmt3c0hNTUlUVnlLNG5LbHlKVWF5VEZQYUdsNnBNclNsSDN3?oc=5",
+    "score": 75,
+    "discovered": "2026-12-19",
+    "ticketStatus": "unknown",
+    "source": "Google News RSS · ellenőrizetlen hírtalálat",
+    "dataQuality": "news",
+    "linkStatus": "news_link",
+    "directEventLink": false,
+    "linkCheckedOn": null,
+    "eventVerified": false
   }
 ]
