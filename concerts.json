@@ -2371,5 +2371,24 @@
     "directEventLink": false,
     "linkCheckedOn": null,
     "eventVerified": false
+  },
+  {
+    "id": "concert-30d80d6d6a51f0ca",
+    "title": "FOMO - Egy ország szíve dobbant meg egyszerre Korda Györgyék utolsó arénás koncertjén",
+    "kind": "koncert",
+    "where": "Budapest és környéke · ellenőrizendő",
+    "date": "",
+    "dateLabel": "Koncerthír · időpont a forrásban",
+    "desc": "Új koncert- vagy jegyhír. A pontos dátumot, helyszínt és jegyértékesítést a szervezőnél ellenőrizd. Ez nem igazolt jegykészlet.",
+    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOb0E4SlpHMXdTQVljaUZPYVJYbnN0NXdoWm40Mlc3NmZmZEJGbWZWbXh0S3dOWGVfc2o2M2FGakJqUlJ5TjZhVzg5YjZwS0NMdWpnZmlaMlJ0T3lOeVZzODk2SzRBTmptNExYTTc2UVJzMHR1OGNOa2w2Vy1PT2xwNERjMzJkRm5sMGNxMW0zMkhtRGJPLXEtZi0wZVJYV21nR3pwbG8tR3Vra19lakpjSHFqQlpxWS1fLWlB?oc=5",
+    "score": 75,
+    "discovered": "2026-12-20",
+    "ticketStatus": "unknown",
+    "source": "Google News RSS · ellenőrizetlen hírtalálat",
+    "dataQuality": "news",
+    "linkStatus": "news_link",
+    "directEventLink": false,
+    "linkCheckedOn": null,
+    "eventVerified": false
   }
 ]
