@@ -195,6 +195,48 @@
     "eventVerified": false
   },
   {
+    "id": "radar-topic-vienna-440a5d42d1820e5ffb",
+    "title": "Direktorinnenführung Die Morgenländer",
+    "kind": "élmény",
+    "interestTopics": [
+      "tortenelem"
+    ],
+    "where": "Wien · helyszín ellenőrizendő",
+    "date": "",
+    "dateLabel": "Témafigyelő hírtalálat · időpont a forrásban",
+    "desc": "Témához kapcsolódó hírtalálat, nem ellenőrzött esemény. Nyisd meg a forrást és ellenőrizd a helyszínt, az időpontot és a részvételt.",
+    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQYlFPczg3OXFOcTVIa0E4N3FVaHZiSUpWN1UwMjU4Y0pLbnE1X18xcFluS0lnYzlTeHd6d25DSmFPLVg1M3l2dHlQMjVDeGR5ckRzbE9obzVtc2d3bmt4WUc0YzNpWkRqX003MlNqMklqYVdGME4yRTJTNVE5Z3oyczM4VXVwdzA2enc?oc=5",
+    "score": 63,
+    "discovered": "2026-12-20",
+    "source": "Tematikus Google News RSS · nem ellenőrzött programjelölt",
+    "dataQuality": "news",
+    "linkStatus": "news_link",
+    "directEventLink": false,
+    "linkCheckedOn": null,
+    "eventVerified": false
+  },
+  {
+    "id": "radar-topic-vienna-f788b1781adb0e6e34",
+    "title": "Zeit zum Hinsehen: Ausstellungen und Messen für Uhrenliebhaber 2027",
+    "kind": "élmény",
+    "interestTopics": [
+      "tortenelem"
+    ],
+    "where": "Wien · helyszín ellenőrizendő",
+    "date": "",
+    "dateLabel": "Témafigyelő hírtalálat · időpont a forrásban",
+    "desc": "Témához kapcsolódó hírtalálat, nem ellenőrzött esemény. Nyisd meg a forrást és ellenőrizd a helyszínt, az időpontot és a részvételt.",
+    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxONXM0LVZtSm9uTzlxMGhCOFBlWW5QbEtNbHNlN2NqUkNvOGo4dVJqYnQ5b21zNzk5OEVZZTNEdXlkRmRWczVPc1Vxb09ESmNKZ1FodnVKbnVrNll5UjVlcUJVUkZPT0NsMHJTY1VjdEVQd1UxX01ScjFtTF8xVG91ZWtIZkxWb0JGRlNTc3o1RzhKbHItZkFRWDYwWnpTb1dGUXMwWm9QRTh1Zw?oc=5",
+    "score": 63,
+    "discovered": "2026-12-20",
+    "source": "Tematikus Google News RSS · nem ellenőrzött programjelölt",
+    "dataQuality": "news",
+    "linkStatus": "news_link",
+    "directEventLink": false,
+    "linkCheckedOn": null,
+    "eventVerified": false
+  },
+  {
     "id": "radar-topic-vienna-08d32cb1ef18719c7c",
     "title": "Wien Museum: Eine Ausstellung, die auch der Stadt Wien den Spiegel vorhält",
     "kind": "élmény",
