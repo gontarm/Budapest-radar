@@ -63,7 +63,7 @@
     "desc": "Bécsi programhír, nem ellenőrzött esemény. A dátum, a helyszín és a jegyadatok a forrásnál ellenőrizendők.",
     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNMkpMZHpoUUtmUk9nQURWS1QtMWZVRm5NeUVrNTBHcGJ3RmJTTl94TVgtTGFmcnoxN2JaSlozbnJURjVZeEh3MC1VVE5MbVJVVzlITTlTYmo4NDVuSkR1Q0dkNmxCNE9ZUWZhd3pQM0RCQ24wU29zTGhKblNJNmtzOUJlTG43bWtmdnNLU0RBTXczaFNBUjZKR2FHR2kwYjJqSlViOXhtMA?oc=5",
     "score": 60,
-    "discovered": "2026-12-19",
+    "discovered": "2026-12-20",
     "source": "Google News RSS · ellenőrizetlen hírtalálat",
     "dataQuality": "news",
     "linkStatus": "news_link",
@@ -81,8 +81,113 @@
     "desc": "Bécsi programhír, nem ellenőrzött esemény. A dátum, a helyszín és a jegyadatok a forrásnál ellenőrizendők.",
     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1LbVJscEJqRHZXaThscldQbTZZMmNPSjIxdWNPeUNLZGh6aUxNZm4zN2FHZkxFQndDUWNmbF9jRlQxZDJGTEl0bGJtQzdOUFB5WmgwUUFIeXpVNWVEVHNkME40TTNqR1ZXLVE?oc=5",
     "score": 60,
-    "discovered": "2026-12-19",
+    "discovered": "2026-12-20",
     "source": "Google News RSS · ellenőrizetlen hírtalálat",
+    "dataQuality": "news",
+    "linkStatus": "news_link",
+    "directEventLink": false,
+    "linkCheckedOn": null,
+    "eventVerified": false
+  },
+  {
+    "id": "radar-topic-vienna-b83cc15ca7b543ce43",
+    "title": "29 Bewerbungen für die wirtschaftliche Geschäftsführung des KHM",
+    "kind": "élmény",
+    "interestTopics": [
+      "tortenelem"
+    ],
+    "where": "Wien · helyszín ellenőrizendő",
+    "date": "",
+    "dateLabel": "Témafigyelő hírtalálat · időpont a forrásban",
+    "desc": "Témához kapcsolódó hírtalálat, nem ellenőrzött esemény. Nyisd meg a forrást és ellenőrizd a helyszínt, az időpontot és a részvételt.",
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZGdCQWxsWHdJZE1qSFVkWnN2WXJ6d1ZQY3NYUjVybU9PbjR0YkxQQjhIalBWRzF4clo0bGxDRTAycHdibmpQWk1SY2VJdExtNS1JREEtZVhNMkJXZ3BMc2FiVDBtUGQzVlNsQTZaeHZGNTREcmZ4OU80eGVfZ0lFOGJUZVF3U0tNWXJDLURwcGlMT3NnLWI1Z3hmcWVORGRNbXVLSk1veFdMck1Ia1hjMEM0VQ?oc=5",
+    "score": 63,
+    "discovered": "2026-12-20",
+    "source": "Tematikus Google News RSS · nem ellenőrzött programjelölt",
+    "dataQuality": "news",
+    "linkStatus": "news_link",
+    "directEventLink": false,
+    "linkCheckedOn": null,
+    "eventVerified": false
+  },
+  {
+    "id": "radar-topic-vienna-b6e74b2c4b0beab004",
+    "title": "Kleid aus Sisis letzter Nacht: Besondere Ausstellung startet in Speyer",
+    "kind": "élmény",
+    "interestTopics": [
+      "tortenelem"
+    ],
+    "where": "Wien · helyszín ellenőrizendő",
+    "date": "",
+    "dateLabel": "Témafigyelő hírtalálat · időpont a forrásban",
+    "desc": "Témához kapcsolódó hírtalálat, nem ellenőrzött esemény. Nyisd meg a forrást és ellenőrizd a helyszínt, az időpontot és a részvételt.",
+    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOT0pxZmhjTmhydWk3YTZEVjNOb043X1hoSTRnRE5fZ1Zna3R6TkgzZDVIUUVFR1R4ZU91RW9VeXh6WlF6elN0dERNRXVlTGdhN3JiZEpVY2FTWWxDcDd4d3lUbXFIM2VxZDBuUGlIQUhDUVVFdHU4cmlNVDdhS3JNQmtqdlF6bXVocFh2ME5zVjUwLVhXN3dfUmJDRC1HazF4d3VoSHZBMl9Lc1p0RHYwUmdSSkxyYzY3MUVuMUdwMzFpNkNWMVl2RjJn?oc=5",
+    "score": 63,
+    "discovered": "2026-12-20",
+    "source": "Tematikus Google News RSS · nem ellenőrzött programjelölt",
+    "dataQuality": "news",
+    "linkStatus": "news_link",
+    "directEventLink": false,
+    "linkCheckedOn": null,
+    "eventVerified": false
+  },
+  {
+    "id": "radar-topic-vienna-aeb1c31f5eeda96f54",
+    "title": "Sonderausstellungen 2027 im Naturhistorischen Museum Wien",
+    "kind": "élmény",
+    "interestTopics": [
+      "tortenelem"
+    ],
+    "where": "Wien · helyszín ellenőrizendő",
+    "date": "",
+    "dateLabel": "Témafigyelő hírtalálat · időpont a forrásban",
+    "desc": "Témához kapcsolódó hírtalálat, nem ellenőrzött esemény. Nyisd meg a forrást és ellenőrizd a helyszínt, az időpontot és a részvételt.",
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPTmhmTlVVVDlkUGZiTEpXdTZYbTViQlpGYkVqY1ppZnJicG51eTd2dG1CMEVvbUxEMUJVMnlGVUNJaWdVdWh3MGIwaTJ2bUlQSGg3b0c3SmZkUWxNVVJPNHFTdUdfbWlwMWhZdTlCSnRULWpycnBOMDU0SG8wSVkxaEZnNGlUZ3BWV0t5TDNVLXlvWUI0Zm1tNVI5MURabDJYOXp1Wk1wUjBVQU1QOHV0dlFURDc?oc=5",
+    "score": 63,
+    "discovered": "2026-12-20",
+    "source": "Tematikus Google News RSS · nem ellenőrzött programjelölt",
+    "dataQuality": "news",
+    "linkStatus": "news_link",
+    "directEventLink": false,
+    "linkCheckedOn": null,
+    "eventVerified": false
+  },
+  {
+    "id": "radar-topic-vienna-50399036aac12c16ff",
+    "title": "Ausstellungen in Wien: 20 Tipps für den Winter 2026/2027",
+    "kind": "élmény",
+    "interestTopics": [
+      "tortenelem"
+    ],
+    "where": "Wien · helyszín ellenőrizendő",
+    "date": "",
+    "dateLabel": "Témafigyelő hírtalálat · időpont a forrásban",
+    "desc": "Témához kapcsolódó hírtalálat, nem ellenőrzött esemény. Nyisd meg a forrást és ellenőrizd a helyszínt, az időpontot és a részvételt.",
+    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNWl9PeDRMLWtWcHpYQjlldHFpcVVtTElJbks0a0c4YmVnMXVnUm1iY1BlWkdWeUVGWnA0MXNIT2J1eHpKN3hkQWZvRzY4cVU2elhzR2U1SWhDeVhveWVfa1A1dF9iOVBpS25EOTRTQ1dQVXQwT3hKRVYtOElfSXNaRkYwZENUb054N3c?oc=5",
+    "score": 63,
+    "discovered": "2026-12-20",
+    "source": "Tematikus Google News RSS · nem ellenőrzött programjelölt",
+    "dataQuality": "news",
+    "linkStatus": "news_link",
+    "directEventLink": false,
+    "linkCheckedOn": null,
+    "eventVerified": false
+  },
+  {
+    "id": "radar-topic-vienna-efdc3dfb671ed5d33f",
+    "title": "Führungen durch Bahn-Bunker unter dem DB Museum",
+    "kind": "élmény",
+    "interestTopics": [
+      "tortenelem"
+    ],
+    "where": "Wien · helyszín ellenőrizendő",
+    "date": "",
+    "dateLabel": "Témafigyelő hírtalálat · időpont a forrásban",
+    "desc": "Témához kapcsolódó hírtalálat, nem ellenőrzött esemény. Nyisd meg a forrást és ellenőrizd a helyszínt, az időpontot és a részvételt.",
+    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPQWRRWFVnczd3QUxPWnJacGN1V05RbzJwNTBMSk56TTRKbzBRWGdIdTIyNWdqZjFIeFVpZXBjLTRNel80b1lCa04tREZOWXo0VVhURXpBMFQyYjlRUGtHX21HM3h1TzdLb0NHWUEyd3ZJcnlmTkxlLTBRRUhRcEdMamdWNHpDTE9RaFdr?oc=5",
+    "score": 63,
+    "discovered": "2026-12-20",
+    "source": "Tematikus Google News RSS · nem ellenőrzött programjelölt",
     "dataQuality": "news",
     "linkStatus": "news_link",
     "directEventLink": false,
@@ -101,27 +206,6 @@
     "dateLabel": "Témafigyelő hírtalálat · időpont a forrásban",
     "desc": "Témához kapcsolódó hírtalálat, nem ellenőrzött esemény. Nyisd meg a forrást és ellenőrizd a helyszínt, az időpontot és a részvételt.",
     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOZ25KaFgySzB4LUNhekdXTUVnTUlOLVBCa2FRMXpWbi1fc2FYSi11TmprV0Qyc01KUWkzNzVpLUY0Mi0yS3lKZVJObUVzSzUwbVpwWlVXTTI1ekNscG5CVVM3NlI3QlQtT3RrWHA3RzdIQjl1UWo0WTdzdEF3TzEtUjRTaGdGVGJzYlJLVzdGa051enFWaGF0U2dRdGRkb3Nk?oc=5",
-    "score": 63,
-    "discovered": "2026-12-19",
-    "source": "Tematikus Google News RSS · nem ellenőrzött programjelölt",
-    "dataQuality": "news",
-    "linkStatus": "news_link",
-    "directEventLink": false,
-    "linkCheckedOn": null,
-    "eventVerified": false
-  },
-  {
-    "id": "radar-topic-vienna-b83cc15ca7b543ce43",
-    "title": "29 Bewerbungen für die wirtschaftliche Geschäftsführung des KHM",
-    "kind": "élmény",
-    "interestTopics": [
-      "tortenelem"
-    ],
-    "where": "Wien · helyszín ellenőrizendő",
-    "date": "",
-    "dateLabel": "Témafigyelő hírtalálat · időpont a forrásban",
-    "desc": "Témához kapcsolódó hírtalálat, nem ellenőrzött esemény. Nyisd meg a forrást és ellenőrizd a helyszínt, az időpontot és a részvételt.",
-    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPSzUtejRsd2wwS095VWM3ZnFsNk9XNjZVbFJvQlV0ZlpONmZFd0lEbjFoN2xpSHZpaFc2bzBDTkdyMzc5T0REc2l0Vm1lZ3JSdWhGS0s4d3Z2ZmVDTXJRc1R0Vm54QjRmWVFvVFZFWENvVl9sdkFlVzZMQXUzRzRBTjU1M3FwbFoza3M4YktRUWJmUkc3XzhhUUZsVHBnanpKRVhZMDJJZW9mUldWaW5NOXVReEhVMDhyZThHNUVR?oc=5",
     "score": 63,
     "discovered": "2026-12-19",
     "source": "Tematikus Google News RSS · nem ellenőrzött programjelölt",
@@ -153,71 +237,8 @@
     "eventVerified": false
   },
   {
-    "id": "radar-topic-vienna-b6e74b2c4b0beab004",
-    "title": "Kleid aus Sisis letzter Nacht: Besondere Ausstellung startet in Speyer",
-    "kind": "élmény",
-    "interestTopics": [
-      "tortenelem"
-    ],
-    "where": "Wien · helyszín ellenőrizendő",
-    "date": "",
-    "dateLabel": "Témafigyelő hírtalálat · időpont a forrásban",
-    "desc": "Témához kapcsolódó hírtalálat, nem ellenőrzött esemény. Nyisd meg a forrást és ellenőrizd a helyszínt, az időpontot és a részvételt.",
-    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOT0pxZmhjTmhydWk3YTZEVjNOb043X1hoSTRnRE5fZ1Zna3R6TkgzZDVIUUVFR1R4ZU91RW9VeXh6WlF6elN0dERNRXVlTGdhN3JiZEpVY2FTWWxDcDd4d3lUbXFIM2VxZDBuUGlIQUhDUVVFdHU4cmlNVDdhS3JNQmtqdlF6bXVocFh2ME5zVjUwLVhXN3dfUmJDRC1HazF4d3VoSHZBMl9Lc1p0RHYwUmdSSkxyYzY3MUVuMUdwMzFpNkNWMVl2RjJn?oc=5",
-    "score": 63,
-    "discovered": "2026-12-19",
-    "source": "Tematikus Google News RSS · nem ellenőrzött programjelölt",
-    "dataQuality": "news",
-    "linkStatus": "news_link",
-    "directEventLink": false,
-    "linkCheckedOn": null,
-    "eventVerified": false
-  },
-  {
-    "id": "radar-topic-vienna-aeb1c31f5eeda96f54",
-    "title": "Sonderausstellungen 2027 im Naturhistorischen Museum Wien",
-    "kind": "élmény",
-    "interestTopics": [
-      "tortenelem"
-    ],
-    "where": "Wien · helyszín ellenőrizendő",
-    "date": "",
-    "dateLabel": "Témafigyelő hírtalálat · időpont a forrásban",
-    "desc": "Témához kapcsolódó hírtalálat, nem ellenőrzött esemény. Nyisd meg a forrást és ellenőrizd a helyszínt, az időpontot és a részvételt.",
-    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPTmhmTlVVVDlkUGZiTEpXdTZYbTViQlpGYkVqY1ppZnJicG51eTd2dG1CMEVvbUxEMUJVMnlGVUNJaWdVdWh3MGIwaTJ2bUlQSGg3b0c3SmZkUWxNVVJPNHFTdUdfbWlwMWhZdTlCSnRULWpycnBOMDU0SG8wSVkxaEZnNGlUZ3BWV0t5TDNVLXlvWUI0Zm1tNVI5MURabDJYOXp1Wk1wUjBVQU1QOHV0dlFURDc?oc=5",
-    "score": 63,
-    "discovered": "2026-12-19",
-    "source": "Tematikus Google News RSS · nem ellenőrzött programjelölt",
-    "dataQuality": "news",
-    "linkStatus": "news_link",
-    "directEventLink": false,
-    "linkCheckedOn": null,
-    "eventVerified": false
-  },
-  {
     "id": "radar-topic-vienna-6930b41028c86d2035",
     "title": "Ausstellungen in Wien: 20 Tipps für diesen Winter",
-    "kind": "élmény",
-    "interestTopics": [
-      "tortenelem"
-    ],
-    "where": "Wien · helyszín ellenőrizendő",
-    "date": "",
-    "dateLabel": "Témafigyelő hírtalálat · időpont a forrásban",
-    "desc": "Témához kapcsolódó hírtalálat, nem ellenőrzött esemény. Nyisd meg a forrást és ellenőrizd a helyszínt, az időpontot és a részvételt.",
-    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNWl9PeDRMLWtWcHpYQjlldHFpcVVtTElJbks0a0c4YmVnMXVnUm1iY1BlWkdWeUVGWnA0MXNIT2J1eHpKN3hkQWZvRzY4cVU2elhzR2U1SWhDeVhveWVfa1A1dF9iOVBpS25EOTRTQ1dQVXQwT3hKRVYtOElfSXNaRkYwZENUb054N3c?oc=5",
-    "score": 63,
-    "discovered": "2026-12-19",
-    "source": "Tematikus Google News RSS · nem ellenőrzött programjelölt",
-    "dataQuality": "news",
-    "linkStatus": "news_link",
-    "directEventLink": false,
-    "linkCheckedOn": null,
-    "eventVerified": false
-  },
-  {
-    "id": "radar-topic-vienna-50399036aac12c16ff",
-    "title": "Ausstellungen in Wien: 20 Tipps für den Winter 2026/2027",
     "kind": "élmény",
     "interestTopics": [
       "tortenelem"
