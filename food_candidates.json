@@ -1,5 +1,23 @@
 [
   {
+    "id": "food-lead-21b1afe1cc550c508a",
+    "city": "vienna",
+    "headline": "Flughafen Wien bekommt 30 neue Geschäfte und Restaurants - Der Standard",
+    "articleUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNUGsyV0MtRUdjMXdJbW9zRGtEUWhiSzB5VkhXUF9EemprYmY4MU0xX19JQmpwV1hxM2paNENOQ2I2azMyRHZCUVdvMTdydmNaSmRCR0w0QkNVZG5QeU5pcG5paXVPb2dnaXhrOUw1TnJDSms1bGtIZk4xTTBRZ2loLWlYMm9mdzRqblRxMkN4U0tjRmpHNFk3T2FKY2xNLW9BQUJrNGtVUEgxTHpfT2J2YnFB?oc=5",
+    "published": "2026-12-21",
+    "status": "candidate",
+    "note": "Nem ellenőrzött hírtalálat. A hely neve, pontos címe és működése még igazolandó."
+  },
+  {
+    "id": "food-lead-33433d3acb796227c7",
+    "city": "vienna",
+    "headline": "Neueröffnung: Mangal bringt kaukasische und koschere Küche in die Leopoldstadt - MeinBezirk.at",
+    "articleUrl": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNTzkwejBGeTNVdjdkS1RIN3BITFpUbnlVRFIyWnJhTGNNWUNIenJiUGhrLVFTbWFPbWYzRHQ5WkcyV0lra1NHNUI2cEw4UFdPb3ZkNTNzMkVWMlNkR1djeUs2TUtzcFhTZEhPdl9ZdkZDNlNTaWNJTHZ6ZVhtZXc2eS1mMGxtNHg4Nl96ZTV4YmlfdUtXTFVHM1dwT1FFZ0QzY1RHRXlCM2hrbG9jMTQ2c29LQnBHd25pdURxSkpBSU5zdnVR?oc=5",
+    "published": "2026-12-21",
+    "status": "candidate",
+    "note": "Nem ellenőrzött hírtalálat. A hely neve, pontos címe és működése még igazolandó."
+  },
+  {
     "id": "food-lead-59f6415e97616e189f",
     "city": "vienna",
     "headline": "McDonald’s Heiligenstadt feiert Wiedereröffnung in Döbling - Wiener Bezirksblatt",
@@ -189,6 +207,15 @@
     "note": "Nem ellenőrzött hírtalálat. A hely neve, pontos címe és működése még igazolandó."
   },
   {
+    "id": "food-lead-ec83fbf61308f92600",
+    "city": "vienna",
+    "headline": "Unsere besten Restaurants in 1140 Wien (Penzing) - Gastro.News",
+    "articleUrl": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBNM01mLVJ4YXgwNTR0ejZXOVhsSUl6QXgzVHR0d0lKSEVvY1RVMDdNeWxydlZhRUVPaExxUXFwN0VVRzQ5OElHNGllTjU5MWlVMDhyZlg4RlluNlV2dFFocGphTVNsX0JwMjczQ3pEeDlveTlaVFE?oc=5",
+    "published": "2026-12-13",
+    "status": "candidate",
+    "note": "Nem ellenőrzött hírtalálat. A hely neve, pontos címe és működése még igazolandó."
+  },
+  {
     "id": "food-lead-871b9dd08330fdc21e",
     "city": "vienna",
     "headline": "Neulengbach: Neues italienisches Lokal „Limoni“ in der Tullner Straße eröffnet - Welt Stimme",
@@ -220,6 +247,15 @@
     "city": "vienna",
     "headline": "Ein Turm von 1023 und 10 Zimmer ab 240 €: Das Hotel Château de Brissac eröffnet im Hérault in Südfrankreich - La Revue des Hôtels",
     "articleUrl": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOVHpVLWlWUUpPT1JWTUtMNW1rWjMteXNsam52M1lPVWc5a3NKRjNTUkdlT051WngyWXJ4Z0JudUZITXZtNHdxamxpbmdHNnJpMlc0Z0x4Y1pTRXNoMkd6cy1vYVBnZUlQblRBLVBwcDU3blI0cnBKVTliS19JNkh3OUFPd0Z1cDBvNXZ3dmV3?oc=5",
+    "published": "2026-12-12",
+    "status": "candidate",
+    "note": "Nem ellenőrzött hírtalálat. A hely neve, pontos címe és működése még igazolandó."
+  },
+  {
+    "id": "food-lead-c960943113ee3c443c",
+    "city": "vienna",
+    "headline": "Wien: 5 Rooftop-Bars für Cocktails - Gastro.News",
+    "articleUrl": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9aSnE5ZkdRZ1VPNk9MeElBbHlVUWZmaGR1aWZEM0lTYlhFZmRXQ0V1cmRSUTJhM2stNHJVN3pwOXkzMlhDbnNmeWhmT1ViQVNzVURydHl0cnBtQVlreEN3SmVVWHZPMGJqYnZmX0FGcW9KN2hQZ2RqeENB?oc=5",
     "published": "2026-12-12",
     "status": "candidate",
     "note": "Nem ellenőrzött hírtalálat. A hely neve, pontos címe és működése még igazolandó."
@@ -725,24 +761,6 @@
     "headline": "100 Baguettes um 1 Euro – Bageterie Boulevard eröffnet ersten Standort in Wien - Heute",
     "articleUrl": "https://news.google.com/rss/articles/CBMijwFBVV95cUxObVg0N1NMZWJKa0ZqOVF4U0hGaVJSeWRYSDhjR3ltbzFPdjB1clctNGtwU1dPNmwxd2h2TDd1MV9HSWUtRXZEdlVjV0JZRlBvelptNUlUYlpXY20yWEVrUTAzRnJLTGQtQmRfSE5BRjV0aXRPM19uZ29mNVJQaDM0S1RybFR5eHl5R01PTXY3RQ?oc=5",
     "published": "2026-11-30",
-    "status": "candidate",
-    "note": "Nem ellenőrzött hírtalálat. A hely neve, pontos címe és működése még igazolandó."
-  },
-  {
-    "id": "food-lead-c60aa1555239e805ce",
-    "city": "budapest",
-    "headline": "Új éttermek, újranyitó régi kedvencek – 7 étterem, amit érdemes felfedezni Budapesten - | hvg.hu",
-    "articleUrl": "https://news.google.com/rss/articles/CBMingFBVV95cUxNeGdIMzhaazZwY21aRDJHd2g5eHNyY0Jqc0g3cnFvQldBUHpabXR6RGZNd2FWRVFzcDdTTHZKcnotYXNfZXRfdEF0U09vMEdqTU1nMzNya3ZIX1piRVZzb2pQS21iM29hejdlbTFyZTVUM2stT25fdEhseW45SUVFR0RVdURBWGFndTE3REU4bjJZRDRlY2JPWVZHRjhDUQ?oc=5",
-    "published": "2026-11-29",
-    "status": "candidate",
-    "note": "Nem ellenőrzött hírtalálat. A hely neve, pontos címe és működése még igazolandó."
-  },
-  {
-    "id": "food-lead-6f2641c0b9806a1109",
-    "city": "vienna",
-    "headline": "Die besten 5 Wiener Restaurants für Spare Ribs - Gastro.News",
-    "articleUrl": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9FVm9wTGZoVEFYNm5SdXFKQ0txM0dRdXpoS0lzU2FWbTFUY2NpTE9fSExNc2pnYjNLWUR5eHBaYmxMWE9IOFE?oc=5",
-    "published": "2026-11-29",
     "status": "candidate",
     "note": "Nem ellenőrzött hírtalálat. A hely neve, pontos címe és működése még igazolandó."
   }
