@@ -2439,5 +2439,24 @@
     "directEventLink": false,
     "linkCheckedOn": null,
     "eventVerified": false
+  },
+  {
+    "id": "concert-620df507ea4d06d7",
+    "title": "Megvan az ötödik INOTA Fesztivál első tizenkét fellépője",
+    "kind": "koncert",
+    "where": "Budapest és környéke · ellenőrizendő",
+    "date": "",
+    "dateLabel": "Koncerthír · időpont a forrásban",
+    "desc": "Új koncert- vagy jegyhír. A pontos dátumot, helyszínt és jegyértékesítést a szervezőnél ellenőrizd. Ez nem igazolt jegykészlet.",
+    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPVEk2M2cwNHpmNEZ5ZUd4NFVRZUtVREZ4bVVuWkx0Ymw0VTF0T0JVUFJLWUZ2b19uS1lqWmljWlIzR29aRF9qRUJqd0NXeWp1c1U2RFM5TkNPVUVHVlBkZDNtSG5lR180YkJDaUhYRGUtYmpITGRvMWlLX2pzN2l0bmVR?oc=5",
+    "score": 75,
+    "discovered": "2026-12-22",
+    "ticketStatus": "unknown",
+    "source": "Google News RSS · ellenőrizetlen hírtalálat",
+    "dataQuality": "news",
+    "linkStatus": "news_link",
+    "directEventLink": false,
+    "linkCheckedOn": null,
+    "eventVerified": false
   }
 ]
