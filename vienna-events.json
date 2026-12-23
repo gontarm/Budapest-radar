@@ -72,6 +72,27 @@
     "eventVerified": false
   },
   {
+    "id": "radar-topic-vienna-4aabbffa5c5dcfcc46",
+    "title": "Türkisch, Griechisch & Co.: Neubauer Bezirksmuseum bietet bald Führungen in vielen Sprachen",
+    "kind": "élmény",
+    "interestTopics": [
+      "technika"
+    ],
+    "where": "Wien · helyszín ellenőrizendő",
+    "date": "",
+    "dateLabel": "Témafigyelő hírtalálat · időpont a forrásban",
+    "desc": "Témához kapcsolódó hírtalálat, nem ellenőrzött esemény. Nyisd meg a forrást és ellenőrizd a helyszínt, az időpontot és a részvételt.",
+    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPWjMwd2Rka0dSa0VPZ0RqbVo4Y01VSW5vUEFkbUhQenNmNkh2YVRBSHdwNll5ZzhsTV81N28xS3NaYjdXeGg1Q3FkQVMzcGp1VWlXYUJEVVZNSDNyRXBOZjloamQ3eEdCNzVrUS1yaGZoc3FwdWpfdGIwa2FjYkJKbjB0UzExdnd3S0FFWXB0dzZpbnU3SWVGbzctQnA1MThuNE02dy1ETkktM3pzLUlsRFVHZnpER0d1?oc=5",
+    "score": 63,
+    "discovered": "2026-12-23",
+    "source": "Tematikus Google News RSS · nem ellenőrzött programjelölt",
+    "dataQuality": "news",
+    "linkStatus": "news_link",
+    "directEventLink": false,
+    "linkCheckedOn": null,
+    "eventVerified": false
+  },
+  {
     "id": "radar-topic-vienna-b6e74b2c4b0beab004",
     "title": "Kleid aus Sisis letzter Nacht: Besondere Ausstellung startet in Speyer",
     "kind": "élmény",
@@ -209,27 +230,6 @@
     "dateLabel": "Témafigyelő hírtalálat · időpont a forrásban",
     "desc": "Témához kapcsolódó hírtalálat, nem ellenőrzött esemény. Nyisd meg a forrást és ellenőrizd a helyszínt, az időpontot és a részvételt.",
     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxONXM0LVZtSm9uTzlxMGhCOFBlWW5QbEtNbHNlN2NqUkNvOGo4dVJqYnQ5b21zNzk5OEVZZTNEdXlkRmRWczVPc1Vxb09ESmNKZ1FodnVKbnVrNll5UjVlcUJVUkZPT0NsMHJTY1VjdEVQd1UxX01ScjFtTF8xVG91ZWtIZkxWb0JGRlNTc3o1RzhKbHItZkFRWDYwWnpTb1dGUXMwWm9QRTh1Zw?oc=5",
-    "score": 63,
-    "discovered": "2026-12-21",
-    "source": "Tematikus Google News RSS · nem ellenőrzött programjelölt",
-    "dataQuality": "news",
-    "linkStatus": "news_link",
-    "directEventLink": false,
-    "linkCheckedOn": null,
-    "eventVerified": false
-  },
-  {
-    "id": "radar-topic-vienna-4aabbffa5c5dcfcc46",
-    "title": "Türkisch, Griechisch & Co.: Neubauer Bezirksmuseum bietet bald Führungen in vielen Sprachen",
-    "kind": "élmény",
-    "interestTopics": [
-      "technika"
-    ],
-    "where": "Wien · helyszín ellenőrizendő",
-    "date": "",
-    "dateLabel": "Témafigyelő hírtalálat · időpont a forrásban",
-    "desc": "Témához kapcsolódó hírtalálat, nem ellenőrzött esemény. Nyisd meg a forrást és ellenőrizd a helyszínt, az időpontot és a részvételt.",
-    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPWjMwd2Rka0dSa0VPZ0RqbVo4Y01VSW5vUEFkbUhQenNmNkh2YVRBSHdwNll5ZzhsTV81N28xS3NaYjdXeGg1Q3FkQVMzcGp1VWlXYUJEVVZNSDNyRXBOZjloamQ3eEdCNzVrUS1yaGZoc3FwdWpfdGIwa2FjYkJKbjB0UzExdnd3S0FFWXB0dzZpbnU3SWVGbzctQnA1MThuNE02dy1ETkktM3pzLUlsRFVHZnpER0d1?oc=5",
     "score": 63,
     "discovered": "2026-12-21",
     "source": "Tematikus Google News RSS · nem ellenőrzött programjelölt",
