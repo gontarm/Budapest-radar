@@ -66,7 +66,70 @@
     "desc": "Témához kapcsolódó hírtalálat, nem ellenőrzött esemény. Nyisd meg a forrást és ellenőrizd a helyszínt, az időpontot és a részvételt.",
     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxONXM0LVZtSm9uTzlxMGhCOFBlWW5QbEtNbHNlN2NqUkNvOGo4dVJqYnQ5b21zNzk5OEVZZTNEdXlkRmRWczVPc1Vxb09ESmNKZ1FodnVKbnVrNll5UjVlcUJVUkZPT0NsMHJTY1VjdEVQd1UxX01ScjFtTF8xVG91ZWtIZkxWb0JGRlNTc3o1RzhKbHItZkFRWDYwWnpTb1dGUXMwWm9QRTh1Zw?oc=5",
     "score": 63,
-    "discovered": "2026-12-25",
+    "discovered": "2026-12-26",
+    "source": "Tematikus Google News RSS · nem ellenőrzött programjelölt",
+    "dataQuality": "news",
+    "linkStatus": "news_link",
+    "directEventLink": false,
+    "linkCheckedOn": null,
+    "eventVerified": false
+  },
+  {
+    "id": "radar-topic-vienna-b6e74b2c4b0beab004",
+    "title": "Kleid aus Sisis letzter Nacht: Besondere Ausstellung startet in Speyer",
+    "kind": "élmény",
+    "interestTopics": [
+      "tortenelem"
+    ],
+    "where": "Wien · helyszín ellenőrizendő",
+    "date": "",
+    "dateLabel": "Témafigyelő hírtalálat · időpont a forrásban",
+    "desc": "Témához kapcsolódó hírtalálat, nem ellenőrzött esemény. Nyisd meg a forrást és ellenőrizd a helyszínt, az időpontot és a részvételt.",
+    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOT0pxZmhjTmhydWk3YTZEVjNOb043X1hoSTRnRE5fZ1Zna3R6TkgzZDVIUUVFR1R4ZU91RW9VeXh6WlF6elN0dERNRXVlTGdhN3JiZEpVY2FTWWxDcDd4d3lUbXFIM2VxZDBuUGlIQUhDUVVFdHU4cmlNVDdhS3JNQmtqdlF6bXVocFh2ME5zVjUwLVhXN3dfUmJDRC1HazF4d3VoSHZBMl9Lc1p0RHYwUmdSSkxyYzY3MUVuMUdwMzFpNkNWMVl2RjJn?oc=5",
+    "score": 63,
+    "discovered": "2026-12-26",
+    "source": "Tematikus Google News RSS · nem ellenőrzött programjelölt",
+    "dataQuality": "news",
+    "linkStatus": "news_link",
+    "directEventLink": false,
+    "linkCheckedOn": null,
+    "eventVerified": false
+  },
+  {
+    "id": "radar-topic-vienna-440a5d42d1820e5ffb",
+    "title": "Direktorinnenführung Die Morgenländer",
+    "kind": "élmény",
+    "interestTopics": [
+      "tortenelem"
+    ],
+    "where": "Wien · helyszín ellenőrizendő",
+    "date": "",
+    "dateLabel": "Témafigyelő hírtalálat · időpont a forrásban",
+    "desc": "Témához kapcsolódó hírtalálat, nem ellenőrzött esemény. Nyisd meg a forrást és ellenőrizd a helyszínt, az időpontot és a részvételt.",
+    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQYlFPczg3OXFOcTVIa0E4N3FVaHZiSUpWN1UwMjU4Y0pLbnE1X18xcFluS0lnYzlTeHd6d25DSmFPLVg1M3l2dHlQMjVDeGR5ckRzbE9obzVtc2d3bmt4WUc0YzNpWkRqX003MlNqMklqYVdGME4yRTJTNVE5Z3oyczM4VXVwdzA2enc?oc=5",
+    "score": 63,
+    "discovered": "2026-12-26",
+    "source": "Tematikus Google News RSS · nem ellenőrzött programjelölt",
+    "dataQuality": "news",
+    "linkStatus": "news_link",
+    "directEventLink": false,
+    "linkCheckedOn": null,
+    "eventVerified": false
+  },
+  {
+    "id": "radar-topic-vienna-daca3646d49b081153",
+    "title": "Türkisch, Griechisch & Co.: Neubauer Bezirksmuseum bietet bald Führungen in vielen Sprachen",
+    "kind": "élmény",
+    "interestTopics": [
+      "tortenelem"
+    ],
+    "where": "Wien · helyszín ellenőrizendő",
+    "date": "",
+    "dateLabel": "Témafigyelő hírtalálat · időpont a forrásban",
+    "desc": "Témához kapcsolódó hírtalálat, nem ellenőrzött esemény. Nyisd meg a forrást és ellenőrizd a helyszínt, az időpontot és a részvételt.",
+    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPWjMwd2Rka0dSa0VPZ0RqbVo4Y01VSW5vUEFkbUhQenNmNkh2YVRBSHdwNll5ZzhsTV81N28xS3NaYjdXeGg1Q3FkQVMzcGp1VWlXYUJEVVZNSDNyRXBOZjloamQ3eEdCNzVrUS1yaGZoc3FwdWpfdGIwa2FjYkJKbjB0UzExdnd3S0FFWXB0dzZpbnU3SWVGbzctQnA1MThuNE02dy1ETkktM3pzLUlsRFVHZnpER0d1?oc=5",
+    "score": 63,
+    "discovered": "2026-12-26",
     "source": "Tematikus Google News RSS · nem ellenőrzött programjelölt",
     "dataQuality": "news",
     "linkStatus": "news_link",
@@ -96,27 +159,6 @@
     "eventVerified": false
   },
   {
-    "id": "radar-topic-vienna-b6e74b2c4b0beab004",
-    "title": "Kleid aus Sisis letzter Nacht: Besondere Ausstellung startet in Speyer",
-    "kind": "élmény",
-    "interestTopics": [
-      "tortenelem"
-    ],
-    "where": "Wien · helyszín ellenőrizendő",
-    "date": "",
-    "dateLabel": "Témafigyelő hírtalálat · időpont a forrásban",
-    "desc": "Témához kapcsolódó hírtalálat, nem ellenőrzött esemény. Nyisd meg a forrást és ellenőrizd a helyszínt, az időpontot és a részvételt.",
-    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOT0pxZmhjTmhydWk3YTZEVjNOb043X1hoSTRnRE5fZ1Zna3R6TkgzZDVIUUVFR1R4ZU91RW9VeXh6WlF6elN0dERNRXVlTGdhN3JiZEpVY2FTWWxDcDd4d3lUbXFIM2VxZDBuUGlIQUhDUVVFdHU4cmlNVDdhS3JNQmtqdlF6bXVocFh2ME5zVjUwLVhXN3dfUmJDRC1HazF4d3VoSHZBMl9Lc1p0RHYwUmdSSkxyYzY3MUVuMUdwMzFpNkNWMVl2RjJn?oc=5",
-    "score": 63,
-    "discovered": "2026-12-25",
-    "source": "Tematikus Google News RSS · nem ellenőrzött programjelölt",
-    "dataQuality": "news",
-    "linkStatus": "news_link",
-    "directEventLink": false,
-    "linkCheckedOn": null,
-    "eventVerified": false
-  },
-  {
     "id": "radar-topic-vienna-aeb1c31f5eeda96f54",
     "title": "Sonderausstellungen 2027 im Naturhistorischen Museum Wien",
     "kind": "élmény",
@@ -128,48 +170,6 @@
     "dateLabel": "Témafigyelő hírtalálat · időpont a forrásban",
     "desc": "Témához kapcsolódó hírtalálat, nem ellenőrzött esemény. Nyisd meg a forrást és ellenőrizd a helyszínt, az időpontot és a részvételt.",
     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPTmhmTlVVVDlkUGZiTEpXdTZYbTViQlpGYkVqY1ppZnJicG51eTd2dG1CMEVvbUxEMUJVMnlGVUNJaWdVdWh3MGIwaTJ2bUlQSGg3b0c3SmZkUWxNVVJPNHFTdUdfbWlwMWhZdTlCSnRULWpycnBOMDU0SG8wSVkxaEZnNGlUZ3BWV0t5TDNVLXlvWUI0Zm1tNVI5MURabDJYOXp1Wk1wUjBVQU1QOHV0dlFURDc?oc=5",
-    "score": 63,
-    "discovered": "2026-12-25",
-    "source": "Tematikus Google News RSS · nem ellenőrzött programjelölt",
-    "dataQuality": "news",
-    "linkStatus": "news_link",
-    "directEventLink": false,
-    "linkCheckedOn": null,
-    "eventVerified": false
-  },
-  {
-    "id": "radar-topic-vienna-440a5d42d1820e5ffb",
-    "title": "Direktorinnenführung Die Morgenländer",
-    "kind": "élmény",
-    "interestTopics": [
-      "tortenelem"
-    ],
-    "where": "Wien · helyszín ellenőrizendő",
-    "date": "",
-    "dateLabel": "Témafigyelő hírtalálat · időpont a forrásban",
-    "desc": "Témához kapcsolódó hírtalálat, nem ellenőrzött esemény. Nyisd meg a forrást és ellenőrizd a helyszínt, az időpontot és a részvételt.",
-    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQYlFPczg3OXFOcTVIa0E4N3FVaHZiSUpWN1UwMjU4Y0pLbnE1X18xcFluS0lnYzlTeHd6d25DSmFPLVg1M3l2dHlQMjVDeGR5ckRzbE9obzVtc2d3bmt4WUc0YzNpWkRqX003MlNqMklqYVdGME4yRTJTNVE5Z3oyczM4VXVwdzA2enc?oc=5",
-    "score": 63,
-    "discovered": "2026-12-25",
-    "source": "Tematikus Google News RSS · nem ellenőrzött programjelölt",
-    "dataQuality": "news",
-    "linkStatus": "news_link",
-    "directEventLink": false,
-    "linkCheckedOn": null,
-    "eventVerified": false
-  },
-  {
-    "id": "radar-topic-vienna-daca3646d49b081153",
-    "title": "Türkisch, Griechisch & Co.: Neubauer Bezirksmuseum bietet bald Führungen in vielen Sprachen",
-    "kind": "élmény",
-    "interestTopics": [
-      "tortenelem"
-    ],
-    "where": "Wien · helyszín ellenőrizendő",
-    "date": "",
-    "dateLabel": "Témafigyelő hírtalálat · időpont a forrásban",
-    "desc": "Témához kapcsolódó hírtalálat, nem ellenőrzött esemény. Nyisd meg a forrást és ellenőrizd a helyszínt, az időpontot és a részvételt.",
-    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPWjMwd2Rka0dSa0VPZ0RqbVo4Y01VSW5vUEFkbUhQenNmNkh2YVRBSHdwNll5ZzhsTV81N28xS3NaYjdXeGg1Q3FkQVMzcGp1VWlXYUJEVVZNSDNyRXBOZjloamQ3eEdCNzVrUS1yaGZoc3FwdWpfdGIwa2FjYkJKbjB0UzExdnd3S0FFWXB0dzZpbnU3SWVGbzctQnA1MThuNE02dy1ETkktM3pzLUlsRFVHZnpER0d1?oc=5",
     "score": 63,
     "discovered": "2026-12-25",
     "source": "Tematikus Google News RSS · nem ellenőrzött programjelölt",
