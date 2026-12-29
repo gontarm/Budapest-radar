@@ -2401,5 +2401,24 @@
     "directEventLink": false,
     "linkCheckedOn": null,
     "eventVerified": false
+  },
+  {
+    "id": "concert-9e28376452a80dda",
+    "title": "Jennifer Lopez, Eric Clapton és Rod Stewart is Budapestre jön 2027-ben – elképesztő koncertév vár ránk",
+    "kind": "koncert",
+    "where": "Budapest és környéke · ellenőrizendő",
+    "date": "",
+    "dateLabel": "Koncerthír · időpont a forrásban",
+    "desc": "Új koncert- vagy jegyhír. A pontos dátumot, helyszínt és jegyértékesítést a szervezőnél ellenőrizd. Ez nem igazolt jegykészlet.",
+    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5TYnA4cThjeVNmWDJPdjBick5xNm80RERDYy1Va3cxNGJJZXYxOUgyb1lEUFpvTUZDT1JwTW5yN3UydTRYTkU3TjdTS0dQS09hUW1aOVBvbjI4YWxELXZrUE5ic3hCZ3VicnJkSXNlVWEwRkRUNWFkcnBTUVM?oc=5",
+    "score": 75,
+    "discovered": "2026-12-29",
+    "ticketStatus": "unknown",
+    "source": "Google News RSS · ellenőrizetlen hírtalálat",
+    "dataQuality": "news",
+    "linkStatus": "news_link",
+    "directEventLink": false,
+    "linkCheckedOn": null,
+    "eventVerified": false
   }
 ]
