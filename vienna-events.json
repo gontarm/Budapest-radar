@@ -1,5 +1,26 @@
 [
   {
+    "id": "radar-topic-vienna-aeb1c31f5eeda96f54",
+    "title": "Sonderausstellungen 2027 im Naturhistorischen Museum Wien",
+    "kind": "élmény",
+    "interestTopics": [
+      "tortenelem"
+    ],
+    "where": "Wien · helyszín ellenőrizendő",
+    "date": "",
+    "dateLabel": "Témafigyelő hírtalálat · időpont a forrásban",
+    "desc": "Témához kapcsolódó hírtalálat, nem ellenőrzött esemény. Nyisd meg a forrást és ellenőrizd a helyszínt, az időpontot és a részvételt.",
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPTmhmTlVVVDlkUGZiTEpXdTZYbTViQlpGYkVqY1ppZnJicG51eTd2dG1CMEVvbUxEMUJVMnlGVUNJaWdVdWh3MGIwaTJ2bUlQSGg3b0c3SmZkUWxNVVJPNHFTdUdfbWlwMWhZdTlCSnRULWpycnBOMDU0SG8wSVkxaEZnNGlUZ3BWV0t5TDNVLXlvWUI0Zm1tNVI5MURabDJYOXp1Wk1wUjBVQU1QOHV0dlFURDc?oc=5",
+    "score": 63,
+    "discovered": "2026-12-30",
+    "source": "Tematikus Google News RSS · nem ellenőrzött programjelölt",
+    "dataQuality": "news",
+    "linkStatus": "news_link",
+    "directEventLink": false,
+    "linkCheckedOn": null,
+    "eventVerified": false
+  },
+  {
     "id": "radar-topic-vienna-8feb49fcabd5d75e79",
     "title": "Leonardo und die Leonardisten – Geschichte einer Revolution: Wie sieht die Ausstellung in Mailand aus?",
     "kind": "élmény",
@@ -223,27 +244,6 @@
     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPVTc0WEFUeEJqUGpIRHZhUEFMYngyaDNhUTZfVm9Cal9jUUFSdUtkc3B4OThrTklxUlRlVWZFZFNJdUJhSlEyTkI3WDZjaFM4SU1NZmxBMDVMekh5QzF5T0lqVmstaWR3bEFXU0t5djdGUkg1UEdCYXBpY2dCR0F6OVNEVEF0X0dNelluaHRjal9tTEhoUE1jQ3BNSmg3ZzkyWmFabk9XeXQ0bS05b05HbUdPV2VKT2k3MnpndHZhYVZGRURTV1B0U0RQeHdQTmhJc0pJcA?oc=5",
     "score": 63,
     "discovered": "2026-12-30",
-    "source": "Tematikus Google News RSS · nem ellenőrzött programjelölt",
-    "dataQuality": "news",
-    "linkStatus": "news_link",
-    "directEventLink": false,
-    "linkCheckedOn": null,
-    "eventVerified": false
-  },
-  {
-    "id": "radar-topic-vienna-aeb1c31f5eeda96f54",
-    "title": "Sonderausstellungen 2027 im Naturhistorischen Museum Wien",
-    "kind": "élmény",
-    "interestTopics": [
-      "tortenelem"
-    ],
-    "where": "Wien · helyszín ellenőrizendő",
-    "date": "",
-    "dateLabel": "Témafigyelő hírtalálat · időpont a forrásban",
-    "desc": "Témához kapcsolódó hírtalálat, nem ellenőrzött esemény. Nyisd meg a forrást és ellenőrizd a helyszínt, az időpontot és a részvételt.",
-    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPTmhmTlVVVDlkUGZiTEpXdTZYbTViQlpGYkVqY1ppZnJicG51eTd2dG1CMEVvbUxEMUJVMnlGVUNJaWdVdWh3MGIwaTJ2bUlQSGg3b0c3SmZkUWxNVVJPNHFTdUdfbWlwMWhZdTlCSnRULWpycnBOMDU0SG8wSVkxaEZnNGlUZ3BWV0t5TDNVLXlvWUI0Zm1tNVI5MURabDJYOXp1Wk1wUjBVQU1QOHV0dlFURDc?oc=5",
-    "score": 63,
-    "discovered": "2026-12-29",
     "source": "Tematikus Google News RSS · nem ellenőrzött programjelölt",
     "dataQuality": "news",
     "linkStatus": "news_link",
