@@ -72,6 +72,15 @@
     "note": "Nem ellenőrzött hírtalálat. A hely neve, pontos címe és működése még igazolandó."
   },
   {
+    "id": "food-lead-81ce9b42a508df62f2",
+    "city": "vienna",
+    "headline": "Das sind die Falstaff-Beisln und Casual-Dining-Lokale des Jahres 2026 - Falstaff",
+    "articleUrl": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPbkk4TXliSXFreUx4RzF6NEU3MW5zWnFrdmFQOVRjemNBeDIybE50Ml9ZZDg5WEJpLTZiVEk2S3d0SG94eGRjbjVOUU1Da1lwMEQ3Z1VDYVpqVVFhVC1CQjM0UzZFN0RVWGVqSzFsV1NGeWpkSnNQSFRLcTZobWw4UDg5d25PLUt1aWFmdlNXM21wOEd3S3NPVWxqZFpydXdfdkdEUQ?oc=5",
+    "published": "2026-12-29",
+    "status": "candidate",
+    "note": "Nem ellenőrzött hírtalálat. A hely neve, pontos címe és működése még igazolandó."
+  },
+  {
     "id": "food-lead-cde64b9854f5669281",
     "city": "vienna",
     "headline": "Diese Restaurants und Bars haben 2026 in Dortmund eröffnet und geschlossen Von Balke bis U-Turm - Ruhr Nachrichten",
@@ -761,15 +770,6 @@
     "headline": "Heiß & Frisch: Neue Restaurants in Wien im Dezember 2026 - Wienerin",
     "articleUrl": "https://news.google.com/rss/articles/CBMifEFVX3lxTE4yeWk3bnNwVW5ZYm5QLWdXR2tmVk9HaTZjWGFZc3otQnJUaFFad2hQajlBcE5aOWdveEhuMHA5XzdwczM3b3hVaHE4dnFKLWkzbFhSaTRaY2Q3UVhYWWhMcHU1TTFESDgxRG9WdXpqLVFaUkl4bGpyNTVkS1g?oc=5",
     "published": "2026-12-09",
-    "status": "candidate",
-    "note": "Nem ellenőrzött hírtalálat. A hely neve, pontos címe és működése még igazolandó."
-  },
-  {
-    "id": "food-lead-d95fe715e1b8a746b4",
-    "city": "vienna",
-    "headline": "Top 3: Die besten russischen Restaurants in Wien! - Gastro.News",
-    "articleUrl": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9mczVXRkxPT2c3MTVvdk1WclBmUkVkbUxpbXllTjdvYV91TnByTldPN2NhanA4dWpuQkJIMHRQcUpuRkNqdnZESEVVWQ?oc=5",
-    "published": "2026-12-08",
     "status": "candidate",
     "note": "Nem ellenőrzött hírtalálat. A hely neve, pontos címe és működése még igazolandó."
   }
