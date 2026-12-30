@@ -252,6 +252,27 @@
     "eventVerified": false
   },
   {
+    "id": "radar-topic-vienna-a95bc5abb229f1fe4c",
+    "title": "Kinder- und Jugendführungen im Jüdischen Museum Wien",
+    "kind": "élmény",
+    "interestTopics": [
+      "tortenelem"
+    ],
+    "where": "Wien · helyszín ellenőrizendő",
+    "date": "",
+    "dateLabel": "Témafigyelő hírtalálat · időpont a forrásban",
+    "desc": "Témához kapcsolódó hírtalálat, nem ellenőrzött esemény. Nyisd meg a forrást és ellenőrizd a helyszínt, az időpontot és a részvételt.",
+    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPNkdWLXpFVFpxdDNzSDNzYzRETktaWmowQnBlTzlHUzVERkdPVnZLUWVFbFlBQ0tiSElfVTU2cU9FRTNKWTBxU0FpTjY1bHF2S3lneUo4WWQ0WExob0NHX2dabUVvMUwwZThCVk45ZkJhc05jbW5rQ05uUVhEVzZlREVhcEJsNzV5Q2pjbWFlbjJzUGlW?oc=5",
+    "score": 63,
+    "discovered": "2026-12-30",
+    "source": "Tematikus Google News RSS · nem ellenőrzött programjelölt",
+    "dataQuality": "news",
+    "linkStatus": "news_link",
+    "directEventLink": false,
+    "linkCheckedOn": null,
+    "eventVerified": false
+  },
+  {
     "id": "radar-topic-vienna-440a5d42d1820e5ffb",
     "title": "Direktorinnenführung Die Morgenländer",
     "kind": "élmény",
