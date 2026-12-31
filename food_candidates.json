@@ -171,6 +171,15 @@
     "note": "Nem ellenőrzött hírtalálat. A hely neve, pontos címe és működése még igazolandó."
   },
   {
+    "id": "food-lead-2887348d35cbb0221f",
+    "city": "vienna",
+    "headline": "Heiligabend im 1870 Restaurant Wien | 5-Gänge-Menü - Gastro.News",
+    "articleUrl": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5aaUtUWEgxd3FMX1VvSnlQcGVOZ1RmX203SC00V2tvcTFMX3NkZE5LcVRfV1BUNnNiQjdyYWt4SXVjb2pIQWNnWW1oUlMxMmVWMGdyU2xnT2ttbnNRQ2F6MV9fc0F5Z1E?oc=5",
+    "published": "2026-12-24",
+    "status": "candidate",
+    "note": "Nem ellenőrzött hírtalálat. A hely neve, pontos címe és működése még igazolandó."
+  },
+  {
     "id": "food-lead-f9e0661028091ac15c",
     "city": "vienna",
     "headline": "Restaurant Athen in Voitsberg öffnet an Weihnachten, Silvester und Neujahr mit geänderten Zeiten - Welt Stimme",
@@ -734,60 +743,6 @@
     "headline": "Neue Hoffnung für den Gleis//Garten - Gastro.News",
     "articleUrl": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBpZmNMM2lubFdKeFVTeXZaRmw1dkFubW9CaUhUSEx3RE5ocktZdWJUel9xaTdrV0J3em9DaWllNFIyZGVjMUZOTUVBWHRlam5BMVdzd3VtSFhnQTJLblltczlydHhTUzQ?oc=5",
     "published": "2026-12-10",
-    "status": "candidate",
-    "note": "Nem ellenőrzött hírtalálat. A hely neve, pontos címe és működése még igazolandó."
-  },
-  {
-    "id": "food-lead-9cd799a18030a35b07",
-    "city": "vienna",
-    "headline": "Jakob und Albert Trummer eröffnen „Sanatorium“ - Gaultmillau.at",
-    "articleUrl": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOS0stR3VLYVZ0N1RHUzRzYVhrT1FoT1J0NmhKVkhQbWNnbWxDZy1SZHlXdXdTMXg0a0pGcTZIclNGdDNXOHp6UGp4dFVwZ1N5MkFYQ29qc29uS3h1WW5aTGlURjJTNjRiQ2owZXRNNk92ZVpSV0tQZnNtQ1hqQm91dENrcw?oc=5",
-    "published": "2026-12-09",
-    "status": "candidate",
-    "note": "Nem ellenőrzött hírtalálat. A hely neve, pontos címe és működése még igazolandó."
-  },
-  {
-    "id": "food-lead-73cce9665273a4421b",
-    "city": "budapest",
-    "headline": "Pozsonyban nyitott éttermet a magyar hamburgerlánc - Turizmus.com",
-    "articleUrl": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPa3JSNl9XLTd0aWdmemVkekhSV0Q5Yy1ka1d5WldBSUhEdTFBQkdXZEg5MFlnQWxXY3FTbHNWZTVWOVFDNGJuU2NrbHoxbWZyeVlrNlFzTEo1TXZ0eWMxbjd5QmdEYlpZeVJTb25YZkg1Sm9mNC1mZGtINUFpZDBNRmtzUXFlMlhDTElBZWgwakpuR1dxYmc?oc=5",
-    "published": "2026-12-09",
-    "status": "candidate",
-    "note": "Nem ellenőrzött hírtalálat. A hely neve, pontos címe és működése még igazolandó."
-  },
-  {
-    "id": "food-lead-bd6faf7c86389118ed",
-    "city": "vienna",
-    "headline": "Roomers ParkView eröffnet: Drei neue Genussadressen für Frankfurt - Falstaff",
-    "articleUrl": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPRjBfQ0g2V1BNcUV0RFpKY3Q1eGdxQzVqMC0zRW5VNXgtZHBST3RwbGNhVXJ5bERMRHY2T09CNTJlQVAtOV95YnFUZWxnRDlXX0dEYXM3Z0xxMXE5TVVOX3pjbHZMTEVVNGV3ZGJBUEVrNlRXOWpub3RVNjlrM0U5ZmhaNVNEZEhjTGVmeWxuUzNIaEpmSjQxTVM0eEU5NjVw?oc=5",
-    "published": "2026-12-09",
-    "status": "candidate",
-    "note": "Nem ellenőrzött hírtalálat. A hely neve, pontos címe és működése még igazolandó."
-  },
-  {
-    "id": "food-lead-46a940ada228730a5f",
-    "city": "vienna",
-    "headline": "Roter Teppich und Sekt: So feiert McDonald’s die Eröffnung in Stettbach - ZO-Online",
-    "articleUrl": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOX2ZsVGZkWkdOT25TMHhHb3Z5TjR1dVdWSWRxaDQyc3V4dGY0NWJrRGZFWEx2QU56NWcyckVCSE04VFRmMWk5N3VLZ3dZd1dCeDV1S3c1VE9RSzIwXzVqeVVycThCRmJIdXBhM2YwamZhOXhTYTJSeUExYXlKZUpEdUpiYzZvTFhVMWdpRHpDLVVVNlRucVo0S0NvT18zN2FYMUpadG5aMy14S1c1T2tYdV9iMXZONV9D?oc=5",
-    "published": "2026-12-09",
-    "status": "candidate",
-    "note": "Nem ellenőrzött hírtalálat. A hely neve, pontos címe és működése még igazolandó."
-  },
-  {
-    "id": "food-lead-fdf18d25f4aad632c1",
-    "city": "vienna",
-    "headline": "Top 5: Die besten Lokale für Avocadobrot in Wien! - Gastro.News",
-    "articleUrl": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9hSUxfRWpvYmFZaXdJekxPai1TTjQtNFJHckNVOWptcktPVlM3T1pTS21qRndVeGZMbWZoeWZJemNVV1ZqRUg1TnJSdlZBNE0?oc=5",
-    "published": "2026-12-09",
-    "status": "candidate",
-    "note": "Nem ellenőrzött hírtalálat. A hely neve, pontos címe és működése még igazolandó."
-  },
-  {
-    "id": "food-lead-e02c1d48056b540749",
-    "city": "vienna",
-    "headline": "Heiß & Frisch: Neue Restaurants in Wien im Dezember 2026 - Wienerin",
-    "articleUrl": "https://news.google.com/rss/articles/CBMifEFVX3lxTE4yeWk3bnNwVW5ZYm5QLWdXR2tmVk9HaTZjWGFZc3otQnJUaFFad2hQajlBcE5aOWdveEhuMHA5XzdwczM3b3hVaHE4dnFKLWkzbFhSaTRaY2Q3UVhYWWhMcHU1TTFESDgxRG9WdXpqLVFaUkl4bGpyNTVkS1g?oc=5",
-    "published": "2026-12-09",
     "status": "candidate",
     "note": "Nem ellenőrzött hírtalálat. A hely neve, pontos címe és működése még igazolandó."
   }
