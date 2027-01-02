@@ -2570,5 +2570,24 @@
     "directEventLink": false,
     "linkCheckedOn": null,
     "eventVerified": false
+  },
+  {
+    "id": "concert-73ec8808399e7d02",
+    "title": "Havasi zongora show 2027-ben a Tokaji Fesztiválkatlanban - Jegyek itt!",
+    "kind": "koncert",
+    "where": "Budapest és környéke · ellenőrizendő",
+    "date": "",
+    "dateLabel": "Koncerthír · időpont a forrásban",
+    "desc": "Új koncert- vagy jegyhír. A pontos dátumot, helyszínt és jegyértékesítést a szervezőnél ellenőrizd. Ez nem igazolt jegykészlet.",
+    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNMUZYTDNvUm03UVFqNHlsQTN6VzlsMGVVa19BSFFrcGRvblRJMGNNYUhxenEwNlIzQ1FPSVhSYlo1VWoxbVFuY0pWTFU1V1FfWjhTMkdNMV9JVHkxLVRRX2RlQXJkampHMDE4UXJ1cmRSOVdfV2d3MW4tSHFnaEVlZ05qQWZZOURGZlZ6dmRDZHY3bkJMMV9F?oc=5",
+    "score": 75,
+    "discovered": "2027-01-02",
+    "ticketStatus": "unknown",
+    "source": "Google News RSS · ellenőrizetlen hírtalálat",
+    "dataQuality": "news",
+    "linkStatus": "news_link",
+    "directEventLink": false,
+    "linkCheckedOn": null,
+    "eventVerified": false
   }
 ]
